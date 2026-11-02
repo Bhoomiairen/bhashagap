@@ -1,510 +1,510 @@
 qid,en_title,en_length,en_chars,categories,en_views_12m
-Q11660,Artificial intelligence,282144,86242,science,3684928
-Q10693,Periodic table,256381,95715,science,3111202
-Q405,Moon,308536,88689,science,1993241
-Q230003,Lok Sabha,61852,29252,rights,1839063
-Q12052688,Aadhaar,139370,48405,rights,1497359
-Q544,Solar System,239947,61428,science,1445654
-Q12204,Tuberculosis,180151,52944,diseases;health,1443746
-Q75,Internet,143869,53202,science,1434350
-Q38404,Autism,221946,60756,diseases,1351358
-Q181923,Attention deficit hyperactivity disorder,296180,82239,diseases,1346181
-Q208166,Borderline personality disorder,181074,57920,diseases,1299596
-Q10737,Suicide,196470,55857,diseases,1273372
-Q36956,Leprosy,139746,48752,health,1272787
-Q84263196,COVID-19,288534,71534,diseases;health,1257237
-Q161790,Asperger syndrome,122845,45425,diseases,1216563
-Q244730,Rajya Sabha,50139,14057,rights,1195494
-Q183134,Sepsis,140223,54761,diseases,1153881
-Q19939,Tiger,158799,50989,science,1151614
-Q41112,Schizophrenia,191760,58041,diseases;health,1130794
-Q51993,Ebola,205035,62347,diseases,1119567
-Q68,Computer,140673,55253,science,1114151
-Q395,Mathematics,172387,55879,science,1081475
-Q8392,Zoophilia,27833,12347,diseases,1072907
-Q39222,Rabies,106842,34867,health,1071606
-Q131755,Bipolar disorder,200235,72774,diseases,1041405
-Q201989,Lyme disease,249489,86723,diseases,955098
-Q12214,Smallpox,82632,34138,diseases,908111
-Q188874,Colorectal cancer,162173,52924,diseases,895546
-Q282142,Glioblastoma,88258,28384,diseases,889999
-Q174589,Agoraphobia,47725,17372,diseases,886598
-Q12192,Pneumonia,130838,48541,diseases;health,864315
-Q217519,Bubonic plague,56091,20938,diseases,861605
-Q205764,Endometriosis,108315,44908,diseases,860903
-Q191779,Tourette syndrome,140241,49477,diseases,855287
-Q181843,Necrophilia,75809,26123,diseases,843743
-Q178059,Paraphilia,34099,11698,diseases,839491
-Q178190,Obsessive–compulsive disorder,181730,66038,diseases,798578
-Q503,Banana,139404,46424,agriculture,773812
-Q125928,Climate change,331332,63899,science,762048
-Q190564,Huntington's disease,150964,57328,diseases,747920
-Q12199,HIV/AIDS,221461,64926,diseases;health,730399
-Q118418,Antisocial personality disorder,135544,48687,diseases,657388
-Q7430,DNA,167549,58843,science,650656
-Q10998,Potato,93065,32917,agriculture,647317
-Q189580,Acromegaly,41488,15944,diseases,639505
-Q12152,Myocardial infarction,134080,46670,diseases;health,632827
-Q79793,Measles,125879,38800,health,622192
-Q477108,Constitution of India,130263,43298,rights,619714
-Q5142470,Raynaud syndrome,33721,12750,diseases,614484
-Q23501,Tomato,89084,29258,agriculture,593912
-Q42844,Major depressive disorder,223523,66010,health,588744
-Q129279,Dysentery,37557,16690,diseases,577576
-Q223102,Peritonitis,22854,10414,diseases,570680
-Q183548,Voyeurism,39714,18365,diseases,568250
-Q11575,Maize,94268,30365,agriculture,566482
-Q182155,Shingles,82125,28132,diseases,556737
-Q8486,Coffee,147506,56507,agriculture,548573
-Q12195,Polio,133530,48505,health,527501
-Q83319,Typhoid fever,98999,40116,diseases;health,526217
-Q134649,Diphtheria,64942,25609,diseases,521030
-Q208414,Lymphoma,105347,22968,diseases,517389
-Q12156,Malaria,207401,70202,health,513246
-Q178194,Cystic fibrosis,175019,66785,diseases,511030
-Q267907,Hypersexuality,47516,13884,diseases,508396
-Q55998,Pleurisy,26712,15456,diseases,505395
-Q12090,Cholera,135272,54083,health,505244
-Q199804,Chronic obstructive pulmonary disease,212507,78999,diseases;health,504015
-Q11982,Photosynthesis,111066,49414,science,499585
-Q7944,Earthquake,85116,38839,science,498344
-Q194101,Dwarfism,42855,22305,diseases,497354
-Q275459,Acute radiation syndrome,69210,29436,diseases,495960
-Q12078,Cancer,195947,75428,diseases;health,493732
-Q152234,Edema,30422,15591,diseases,490200
-Q7868,Cell (biology),116403,39390,science,487279
-Q37383,Peanut,76001,23301,agriculture,485242
-Q135005,Phishing,59385,18624,science,482256
-Q12202,Stroke,197626,71282,health,481060
-Q167178,Scabies,60427,23036,diseases,479628
-Q202387,Post-traumatic stress disorder,223126,69543,diseases,478048
-Q169,Mango,51935,15789,agriculture,465792
-Q154865,Botulism,91660,39589,diseases,463748
-Q184627,Human papillomavirus infection,153738,48361,diseases,462566
-Q163865,Scurvy,79923,32052,diseases,455453
-Q558077,Williams syndrome,54775,23482,diseases,452509
-Q207855,Amblyopia,42156,14843,diseases,450697
-Q207367,Infectious mononucleosis,56839,20604,diseases,448335
-Q133244,Jaundice,54381,24740,diseases;health,442624
-Q185034,Sickle cell disease,138307,52242,health,439928
-Q2836,Aphasia,102008,49364,diseases,438127
-Q204933,Decapitation,80333,29913,diseases,435636
-Q154878,Toxoplasmosis,160316,57070,diseases,434972
-Q5090,Rice,99793,29473,agriculture,431082
-Q83030,Dementia,206652,77229,diseases;health,427263
-Q159701,Glaucoma,91520,39958,diseases;health,426091
-Q22645,Smartphone,121722,51594,science,421420
-Q202849,Turner syndrome,82931,37839,diseases,419251
-Q3342808,Coconut,115463,35352,agriculture,418541
-Q844590,Body dysmorphic disorder,43651,18650,diseases,415007
-Q498237,Schizoid personality disorder,166233,45443,diseases,411829
-Q44727,Chickenpox,65109,22273,diseases,410507
-Q8092,Tropical cyclone,216051,63761,science,409837
-Q11995,Pregnancy,153415,57229,diseases;health,409405
-Q188605,Emphysema,44247,18558,diseases,408277
-Q180614,Melanoma,161394,53003,diseases,407937
-Q845787,Histrionic personality disorder,58847,22024,diseases,407805
-Q339221,Gynecomastia,65579,29244,diseases,406911
-Q1072,Heart,146224,77464,science,405208
-Q8070,Tsunami,69315,35680,science,404104
-Q9121,Atom,129556,52861,science,397947
-Q42562,Turmeric,36712,14751,agriculture,394624
-Q332062,Sorghum,58059,12417,agriculture,393411
-Q41861,Hypertension,139032,40013,diseases;health,391032
-Q81375,Chickpea,47110,16984,agriculture,390406
-Q11006,Soybean,145169,56228,agriculture,388474
-Q48318,Urea,64782,29233,agriculture,388463
-Q43084,Black pepper,47871,22414,agriculture,387635
-Q6097,Tea,94528,40799,agriculture,387535
-Q844717,Spina bifida,89693,34788,diseases,384630
-Q183560,Intellectual disability,123571,56755,diseases,382977
-Q193840,Asphyxia,26950,11058,diseases,380778
-Q41571,Epilepsy,176678,69577,health,379171
-Q12198,Sexually transmitted infection,96878,37608,diseases,375230
-Q12206,Diabetes,145939,49224,health,374555
-Q2840,Influenza,118149,65847,diseases;health,373704
-Q12725,Electricity,87463,43194,science,372844
-Q192309,Tinnitus,88171,26178,diseases,372109
-Q15645384,Wheat,144857,41387,agriculture,371408
-Q189561,Narcolepsy,78706,34995,diseases,371396
-Q202758,Hypoglycemia,67398,30807,diseases,365220
-Q958797,Scleroderma,42297,12639,diseases,364629
-Q1063,Evolution,247810,70221,science,362528
-Q11094,Hashimoto's thyroiditis,114441,44989,diseases,360637
-Q41478,Hemorrhoid,58906,21826,diseases,360422
-Q8087,Geometry,110687,35083,science,359752
-Q30953,Dengue fever,78004,25697,diseases;health,357461
-Q33741,Lightning,141449,56232,science,354427
-Q131226,Lentil,39802,20263,agriculture,354202
-Q622527,Self-harm,102608,35180,diseases,348132
-Q15326,Alcoholism,168873,57948,diseases;health,346916
-Q14625808,Cardamom,34917,16060,agriculture,345002
-Q133076,Hernia,48946,22877,diseases,343775
-Q3968,Algebra,142169,42402,science,342586
-Q168403,Myopia,97221,28975,diseases,341313
-Q83931,Locust,58414,21091,agriculture,337512
-Q950511,Résumé,22428,13968,money,334027
-Q133780,Plague (disease),34913,17216,diseases,333681
-Q23485,Onion,74419,26623,agriculture,331730
-Q168805,Gangrene,28765,11447,diseases,328630
-Q199615,Encephalitis,30035,8636,diseases,327327
-Q16501,Hypothyroidism,76835,32192,diseases;health,324912
-Q181754,Heart failure,150365,57324,diseases;health,324323
-Q62736,Osteoarthritis,137427,35201,diseases,323643
-Q216866,Conjoined twins,78564,35100,diseases,320138
-Q644318,Vasculitis,33338,7740,diseases,320021
-Q229058,ISRO,227635,59326,science,319739
-Q492038,Human brain,176751,77400,science,317658
-Q40878,Diarrhea,90955,33235,diseases;health,313917
-Q213600,Sleep apnea,105235,33407,diseases,307573
-Q65049774,Chandrayaan-3,101404,29450,science,305560
-Q47912,Lung cancer,94919,46624,diseases,302635
-Q565276,Sciatica,47497,18504,diseases,287502
-Q12135,Mental disorder,205376,77997,diseases,286782
-Q181257,Prostate cancer,94185,44296,diseases,286245
-Q11457,Cotton,120265,55435,agriculture,284294
-Q36940,Sugarcane,89684,38376,agriculture,283236
-Q1036696,Hypothermia,63670,26884,diseases,282609
-Q5445,Anemia,88673,26212,health,282419
-Q42967,Monsoon,55763,21912,agriculture,282288
-Q209647,Delirium tremens,35302,15558,diseases,279785
-Q101971,Wart,43944,15260,diseases,278462
-Q152401,Foot-and-mouth disease,91059,37583,diseases,277034
-Q154430,Anxiety,98372,35174,diseases,273762
-Q9649,Human digestive system,70121,44703,science,273632
-Q167844,Conjunctivitis,38410,16454,diseases,273342
-Q1869874,Insomnia,141800,50908,diseases,273222
-Q27679782,Goods and Services Tax (India),75814,30929,rights,272311
-Q161380,Credit card,139872,75325,money,270417
-Q12171,Menstruation,66709,23808,health,269458
-Q24949969,Unified Payments Interface,186042,60749,rights,268476
-Q3260656,"Mahatma Gandhi National Rural Employment Guarantee Act, 2005",98222,36952,rights,264891
-Q270673,Personality disorder,142761,57410,diseases,264780
-Q7873,Blood,60754,32752,science,264585
-Q3123403,Elections in India,89955,20704,rights,264015
-Q916280,Restless legs syndrome,78978,24438,diseases,263316
-Q460591,Decompression sickness,152048,71636,diseases,263046
-Q778502,Vaginal discharge,29029,15150,diseases,262793
-Q159557,Coma,52965,23953,diseases,260616
-Q35865,Inflation,135500,67454,money,258940
-Q12174,Obesity,191280,57328,health,258242
-Q161801,SIDS,62098,19475,diseases,256715
-Q8452,Abortion,210303,55676,diseases,252065
-Q461486,Heterochromia,28593,11548,diseases,251693
-Q12705,Renewable energy,210579,58829,science,247225
-Q184674,Erectile dysfunction,75209,24968,diseases,247093
-Q189389,Aneurysm,50908,20443,diseases,245497
-Q3345485,Fundamental rights in India,71407,42759,rights,245344
-Q213373,Ataxia,57815,22694,diseases,245145
-Q134003,Haemophilia,66872,27434,diseases,244443
-Q475000,Stock market,74478,39801,money,244427
-Q35869,Asthma,95740,42721,health,242902
-Q180762,Angina,59351,25983,diseases,241406
-Q243257,Chikungunya,61301,19711,diseases;health,240451
-Q185935,Mania,53220,21635,diseases,238457
-Q100732653,Long COVID,95308,32749,diseases,238340
-Q17101973,Voter ID (India),9487,2719,rights,236074
-Q178790,Trade union,86932,33348,money,235463
-Q608259,Trichotillomania,45954,17644,diseases,234468
-Q8084905,Autoimmune disease,72579,29742,diseases,234082
-Q12125,Common cold,60368,18572,diseases,233783
-Q156537,Domestic violence,350804,107761,diseases,232940
-Q57751738,Coronavirus,97061,32826,diseases,232309
-Q127724,Cataract,36868,21299,health,232105
-Q187440,Hives,54543,25591,diseases,230411
-Q448310,Seborrhoeic dermatitis,37805,15362,diseases,229697
-Q484447,Mung bean,52669,22792,agriculture,225210
-Q61866751,Pradhan Mantri Kisan Samman Nidhi,11226,1880,agriculture,225087
-Q3025883,Type 2 diabetes,108067,29418,diseases,223046
-Q133823,Migraine,116029,37489,diseases,222569
-Q168800,Anaphylaxis,72705,25845,diseases,220104
-Q501829,Gigantism,20507,7937,diseases,218237
-Q185325,Cardiopulmonary resuscitation,140874,45638,health,216135
-Q189331,Arrhythmia,44099,23628,diseases,216080
-Q221159,Schistosomiasis,99385,45282,diseases,215397
-Q110315,Lead poisoning,215893,79977,diseases,211555
-Q183129,Water pollution,62424,24622,science,211127
-Q43183,Insurance,123948,81292,money,208509
-Q389735,Cardiovascular disease,150261,43012,diseases,206138
-Q203601,Pneumothorax,69549,34546,diseases,205822
-Q3908516,Entrepreneurship,130807,59374,money,205362
-Q6853,Hepatitis B,94911,33596,diseases;health,205190
-Q164655,Abscess,36000,13077,diseases,205052
-Q201424,Nuclear warfare,126975,70457,diseases,205006
-Q10686316,Vertigo,42978,16572,diseases,204767
-Q1368943,Intracerebral hemorrhage,47283,17298,diseases,204635
-Q128581,Breast cancer,146514,62396,diseases;health,204332
-Q229256,Dermatitis,70273,22957,diseases,204093
-Q130741,Hallucination,74772,30830,diseases,202146
-Q81867,Albinism,77607,35718,diseases,199596
-Q223867,Brain death,28205,12849,diseases,199484
-Q15401700,Permanent account number,21536,12366,rights,199367
-Q935129,Postpartum depression,161084,69393,health,198003
-Q125367,Carbon monoxide poisoning,107034,38947,diseases,195590
-Q38933,Fever,86009,23920,diseases,194562
-Q79928,Acne,171723,65080,diseases,191200
-Q506616,Drowning,129238,58447,diseases,191073
-Q696490,Panic attack,69379,30455,diseases,190893
-Q544006,Anxiety disorder,79887,28487,health,189468
-Q174876,Breastfeeding,260645,102712,health,189224
-Q185137,Thalassemia,76707,28363,diseases;health,187508
-Q745832,Stillbirth,60611,20811,diseases,185252
-Q193889,Ascites,27903,11956,diseases,184199
-Q177708,Menopause,129604,55019,diseases,182929
-Q178623,Kidney stone disease,135835,51357,diseases;health,180672
-Q3184856,Substance abuse,105282,41781,diseases,180448
-Q153356,Chlamydia,48215,15088,diseases,179602
-Q160796,Delirium,104174,41470,diseases,177033
-Q127076,Vomiting,49191,16710,diseases,176436
-Q501561,Pericarditis,29778,11268,diseases,175963
-Q164778,Rotavirus,90875,25403,diseases,175546
-Q181032,Neurosis,105818,52517,diseases,175406
-Q281928,Social anxiety disorder,90513,32571,diseases,175354
-Q4539,Cooperative,137844,77992,money,175337
-Q166231,Infection,119418,58833,diseases,175046
-Q47041,Biodiversity,180181,55803,science,174789
-Q840143,Streptococcal pharyngitis,33197,9983,diseases,174662
-Q12167,Malnutrition,182983,67367,diseases;health,172501
-Q186676,Stuttering,67118,30886,diseases,169678
-Q1216998,Neoplasm,54755,20941,diseases,169614
-Q28693,Miscarriage,114105,38533,diseases,167015
-Q836356,Croup,27748,12680,diseases,166740
-Q29137,Cybercrime,102149,45950,science,166005
-Q221441,Pellagra,45695,21136,diseases,165325
-Q1229994,Paranoia,39337,20313,diseases,164380
-Q83323,Fertilizer,175438,48715,agriculture,164180
-Q624497,Altitude sickness,49082,22109,diseases,160859
-Q1128431,Vaginismus,28212,10915,diseases,159896
-Q81041,Water cycle,43806,18412,science,159876
-Q20579501,Transsexual,95842,40546,diseases,158334
-Q8068,Flood,70099,37437,science,157413
-Q68104,Reservation in India,89803,34753,rights,157314
-Q80962,Animal husbandry,74982,33443,agriculture,157118
-Q373822,Eating disorder,225638,85936,diseases,156354
-Q169940,Deforestation,189699,65790,science,156022
-Q220989,Nystagmus,43697,15845,diseases,156015
-Q134859,Whooping cough,49083,15341,diseases,154263
-Q41171,Unemployment,148052,76449,money,150362
-Q9687,Traffic collision,115478,48109,diseases,150248
-Q184084,Thiamine deficiency,59374,25349,diseases,149904
-Q201180,Varicose veins,46143,18444,diseases,149843
-Q205972,Alcohol intoxication,51498,17107,diseases,149533
-Q55604588,Ayushman Bharat Yojana,44393,10562,rights,148605
-Q500816,Polyendocrine metabolic ovarian syndrome,71180,33797,diseases;health,148283
-Q103177,SARS,64189,20265,diseases,148129
-Q468787,Hematoma,8520,3368,diseases,146249
-Q180007,Syncope (medicine),58386,29848,diseases,145698
-Q2732840,Gram panchayat,12893,4515,rights,145524
-Q180388,Waste management,91371,40776,science,144311
-Q684924,Rheumatism,11362,4252,diseases,144230
-Q107211,Jute,28317,12082,agriculture,144150
-Q736715,Chronic kidney disease,95111,33661,health,143125
-Q18175130,Swachh Bharat Mission,85687,29911,rights,142517
-Q160105,Cervical cancer,123315,38825,health,142049
-Q178061,Shock (circulatory),51703,23397,diseases,140870
-Q791974,Mutual fund,32065,22089,money,140790
-Q1350326,Frostbite,37697,16216,diseases,140366
-Q853930,Starvation,34823,15014,diseases,138842
-Q261327,Thrombosis,49398,19135,diseases,137861
-Q959606,Compound interest,19078,13989,money,137555
-Q222634,Cleft lip and cleft palate,98674,40759,diseases,136638
-Q692077,Nevus,13549,5475,diseases,135567
-Q388626,Sleepwalking,54609,25043,diseases,134930
-Q181391,Hair loss,52765,24916,diseases,134645
-Q81938,Pain,107105,41306,diseases,134018
-Q326921,Concussion,122480,44968,diseases,133421
-Q281490,Urinary incontinence,74229,30300,diseases,130877
-Q478389,Kyphosis,21055,9600,diseases,129890
-Q133772,Tooth decay,128811,52749,diseases,128891
-Q207334,Hangover,60269,26139,diseases,128663
-Q193607,Idiot,17576,6295,diseases,128591
-Q170518,Burn,84434,30143,diseases,128230
-Q122224,Birth control,157887,47981,health,127495
-Q58952,Hiccup,29552,10397,diseases,127092
-Q1285406,Indian passport,76868,17416,rights,126863
-Q192102,Skin cancer,60484,23143,diseases,125005
-Q188008,Shortness of breath,54165,20719,diseases,124734
-Q42982,Allergy,132072,46232,diseases,122681
-Q8161,Tax,80557,37572,money,122284
-Q40015,Solar energy,77525,34855,science,121875
-Q153861,Tularemia,34912,14018,diseases,121578
-Q131327,Homelessness,242857,109980,diseases,121351
-Q166019,Bleeding,21955,12570,diseases,120960
-Q632559,Pigeon pea,74006,20937,agriculture,120781
-Q206060,Scar,54276,19501,diseases,119023
-Q626608,Life insurance,52968,36275,money,117925
-Q382370,Mpox,96906,29089,diseases,116027
-Q506659,Benign prostatic hyperplasia,112076,27542,diseases,115531
-Q327988,Occupational burnout,117764,41747,diseases,115511
-Q697117,Disc herniation,58414,26102,diseases,114789
-Q647099,Hemoptysis,18603,5094,diseases,113990
-Q552348,Eclampsia,52199,19676,diseases,113901
-Q220783,Arachnophobia,22052,7512,diseases,113665
-Q275419,Hypotension,45707,14575,diseases,113391
-Q1381652,Oral rehydration therapy,48176,20453,health,112138
-Q157661,Hepatitis A,53546,15438,diseases;health,110994
-Q183425,Abdominal pain,46486,15609,diseases,110607
-Q9690,Fatigue,121581,25029,diseases,109148
-Q132580,Recycling,141690,62305,science,109047
-Q591305,Indian elephant,40768,19357,science,108677
-Q162272,Viral hemorrhagic fever,25452,10607,diseases,108489
-Q276469,Blister,15256,8618,diseases,108455
-Q210975,Mycoplasma,42043,10429,diseases,108192
-Q43059,Drought,81838,30921,agriculture,107969
-Q852163,Low back pain,119227,43954,diseases,107709
-Q43987,Avian influenza,60895,23920,diseases,106953
-Q1143900,Panchayati raj in India,30612,16926,rights,106519
-Q66055,Fraction,69631,50754,science,106441
-Q22222755,Skill India,9145,4926,rights,106371
-Q245319,Midday Meal Scheme,42456,17912,rights,106168
-Q7212330,Tobacco smoking,130976,48452,health,105362
-Q3345045,Literacy in India,65939,27240,science,105247
-Q92251,Noise pollution,122673,54599,diseases,104749
-Q272436,Allergic rhinitis,62449,27016,diseases,102941
-Q520127,Periodontal disease,82729,35814,diseases,101499
-Q17085657,Pradhan Mantri Awas Yojana,15782,8929,rights,100242
-Q156223,Pension,87513,44002,money,99470
-Q86,Headache,84523,32578,diseases,99307
-Q737460,Visual impairment,96818,46046,diseases,99249
-Q194041,Phenylketonuria,61017,22569,diseases,98456
-Q2138622,Nutrition,37898,20821,science,98127
-Q186228,Minimum wage,155958,66461,money,97805
-Q131656,Pesticide,101213,39344,agriculture,96436
-Q142807,Floater,33606,15219,diseases,96335
-Q50840653,Pearl millet,26666,11130,agriculture,96067
-Q11453,Irrigation,85412,47894,agriculture,95325
-Q337554,Heat stroke,30459,15137,diseases;health,93832
-Q574491,Bruise,24705,13121,diseases,93726
-Q275466,Embolism,9187,5278,diseases,92206
-Q741713,Panic disorder,85797,33691,diseases,90859
-Q64513386,Bulimia,81481,31071,diseases,90835
-Q468433,Anosmia,43821,11911,diseases,90658
-Q133981,First aid,48672,27212,health,90635
-Q504781,Brassica juncea,21011,6002,agriculture,90563
-Q537297,Heartburn,35854,16120,diseases,90171
-Q244404,Electrical injury,54608,28318,diseases,89860
-Q689985,Lipoma,29394,8905,diseases,88843
-Q11229,Percentage,22173,13941,science,88814
-Q194290,Dehydration,35492,11471,diseases;health,88361
-Q2725604,"Right to Information Act, 2005",37298,14942,rights,88231
-Q718113,Weight loss,54401,15803,diseases,87299
-Q220551,Diabetes insipidus,39227,14866,diseases,86564
-Q1194557,Laryngitis,27117,12312,diseases,86118
-Q373597,Hematuria,30066,16316,diseases,86071
-Q1143025,Oral cancer,82782,31272,health,85763
-Q6452285,Ulcer (dermatology),12554,7391,diseases,85456
-Q187882,Freckle,11107,5335,diseases,85263
-Q17633938,Pradhan Mantri Jan Dhan Yojana,16932,6303,rights,84488
-Q3100540,Green Revolution in India,19441,10405,agriculture,84418
-Q165647,Organic farming,175902,79300,agriculture,84336
-Q932258,Finger millet,34669,18373,agriculture,83094
-Q223907,Tremor,38453,20537,diseases,82271
-Q176353,Beekeeping,95267,41414,agriculture,82044
-Q318005,Nocturnal enuresis,56581,23620,diseases,81058
-Q192579,Jet lag,46220,22060,diseases,80494
-Q179399,Infertility,87347,34750,diseases,79863
-Q4138762,Vitamin D deficiency,68897,25743,health,79740
-Q65090154,Pradhan Mantri Fasal Bima Yojana,15413,9923,agriculture,79473
-Q466475,Trance,49604,28852,diseases,76961
-Q319595,Presbyopia,33052,14356,diseases,76107
-Q7202090,Plastic pollution,173175,68333,science,75892
-Q622604,Pyromania,23477,11465,diseases,75698
-Q186892,Claustrophobia,29791,22592,diseases,74581
-Q3153794,Interest,1199,1092,money,74366
-Q653200,Flat feet,25009,12845,diseases,74154
-Q649717,Sunburn,57370,22809,diseases,74071
-Q1419347,Postpartum infections,40747,18403,diseases,73869
-Q804521,Bacterial vaginosis,56995,15268,diseases,72414
-Q68854,Snakebite,93090,39587,diseases;health,72301
-Q17077477,Ration card (India),25844,13093,rights,69079
-Q334911,Health insurance,100717,52829,money,68979
-Q36855,Swine influenza,84480,34859,diseases,68197
-Q33525,Carcinoma,31655,15446,diseases,68038
-Q18124504,Digital India,17978,7262,rights,67996
-Q191258,Crop rotation,41901,22405,agriculture,67926
-Q192995,Vaccination,100545,35822,health,67561
-Q199602,Itch,34738,14625,diseases,67533
-Q189539,Loan,19251,10155,money,67528
-Q19315768,Sukanya Samriddhi Account,20736,8379,rights,67359
-Q184753,Wound,52727,28637,diseases,67081
-Q131749,Anorexia,177513,70206,diseases,66975
-Q21698220,Antimicrobial resistance,227871,87501,health,66301
-Q676459,Bank account,6650,4198,money,66017
-Q1229911,Food security,166575,71795,agriculture,65576
-Q738292,Japanese encephalitis,39226,14992,health,65454
-Q114085,Rhinitis,34628,11878,diseases,63832
-Q954674,Iron-deficiency anemia,64650,27982,health,63558
-Q202013,Nosebleed,33970,14357,diseases,62884
-Q68833,Bone fracture,51833,22403,diseases,62348
-Q693058,Chest pain,67440,31433,diseases,60206
-Q816422,Dysmenorrhea,48732,18273,diseases,59380
-Q4698355,Air pollution in India,116475,21268,science,59127
-Q16408,Bad breath,47890,27524,diseases,57994
-Q1194496,Scrub typhus,29468,9331,health,57793
-Q846227,Antiviral drug,67147,31101,diseases,57472
-Q19803580,Premiership of Narendra Modi,177891,51350,rights,57266
-Q19600468,Beti Bachao Beti Padhao,23717,7290,rights,56937
-Q653197,Rash,18759,3772,diseases,56523
-Q188506,Online banking,47479,24696,money,55134
-Q835061,Mastitis,48102,22582,diseases,55111
-Q159421,Savings account,7816,4272,money,54271
-Q926217,Microfinance,111184,66394,money,53220
-Q19359283,DigiLocker,14691,5381,rights,53172
-Q14096331,Dairy farming,78565,46208,agriculture,51469
-Q574360,Spasm,6505,2110,diseases,50830
-Q3180893,"Right of Children to Free and Compulsory Education Act, 2009",33478,18026,rights,50538
-Q12133,Deafness,18814,9285,diseases,50149
-Q1109680,Small business,65877,39803,money,49362
-Q746694,Drip irrigation,26261,17446,agriculture,49050
-Q16056283,Child marriage in India,34893,18240,rights,48882
-Q2046113,Visceral leishmaniasis,80415,26594,health,48854
-Q17052027,Dowry system in India,51993,21257,rights,48273
-Q552461,Hand washing,76807,29645,health,48181
-Q209789,Belching,22086,8157,diseases,48133
-Q7758678,Nyctalopia,10843,5421,diseases,46945
-Q246068,Cysticercosis,58169,19738,diseases,45948
-Q192100,Lymphatic filariasis,42329,19981,health,44893
-Q177254,Farsightedness,23698,9967,diseases,42722
-Q19883606,Atal Pension Yojana,12406,4071,rights,41690
-Q889503,Soil erosion,127376,31809,agriculture,39971
-Q205835,Snoring,59163,32912,diseases,39135
-Q676191,Vaginitis,31758,12729,diseases,39130
-Q2715913,Fall armyworm,51867,21035,agriculture,36594
-Q13114450,"Protection of Children from Sexual Offences Act, 2012",26536,9560,rights,35724
-Q16238202,"Protection of Women from Domestic Violence Act, 2005",18253,9374,rights,35651
-Q2723740,Income tax in India,28172,13708,rights,35564
-Q24908602,Pradhan Mantri Ujjwala Yojana,22218,5617,rights,35021
-Q272741,Adenoma,12959,7766,diseases,34840
-Q185089,Acidosis,11808,6993,diseases,34409
-Q85765724,Jal Jeevan Mission,17505,4733,rights,32540
-Q7628806,Stunted growth,80240,32862,health,32426
-Q326643,Hepatitis E,64730,18739,diseases,31972
-Q3610538,Public interest litigation in India,26442,18072,rights,31621
-Q470747,Sprain,27866,11112,diseases,30661
-Q5453097,First information report,4102,1899,rights,30062
-Q19895373,Pradhan Mantri Jeevan Jyoti Bima Yojana,11569,5507,rights,29668
-Q143925,Toothache,92434,47665,diseases,28916
-Q2724674,Self-help group (finance),7087,3918,money,28678
-Q60901,Public Distribution System (India),68029,37421,agriculture,27305
-Q66809767,"Consumer Protection Act, 2019",8353,3380,rights,26754
-Q202080,Soil fertility,63475,19962,agriculture,26216
-Q8071861,Zika fever,134240,36568,diseases,25090
-Q193078,Injury in humans,60653,28248,diseases,24919
-Q19883848,Pradhan Mantri Suraksha Bima Yojana,10812,3451,rights,22529
-Q1428431,Integrated Child Development Services,13523,5200,rights,22066
-Q850171,Job interview,183189,94711,money,21965
-Q193918,Boil (infection),13426,5618,diseases,20733
-Q55379706,Minimum support price (India),26506,12144,agriculture,20554
-Q61357997,Startup India,9055,3508,rights,20404
-Q15056197,"National Food Security Act, 2013",36645,19926,rights,20392
-Q525309,Integrated pest management,72139,29516,agriculture,19007
-Q324509,Joint dislocation,38666,15446,diseases,17519
-Q194435,Vitamin deficiency,50353,12382,diseases,16906
-Q3345469,Directive Principles in India,29225,16336,rights,16751
-Q3308829,Prenatal care,43443,20117,health,16589
-Q13114470,Lok Adalat,13136,7180,rights,16172
-Q640285,Time deposit,5657,2378,money,13794
-Q2006818,Skeletal muscle cramp,19283,7264,diseases,12262
-Q3525860,Personal budget,8357,4833,money,9224
-Q6416396,Kisan Credit Card,2423,1307,agriculture,7440
-Q19898423,Soil Health Card Scheme,4165,1931,agriculture,4273
+Q11660,Artificial intelligence,285504,86574,science,3887673
+Q10693,Periodic table,256401,95735,science,2987011
+Q405,Moon,291559,82802,science,1970081
+Q230003,Lok Sabha,61732,29255,rights,1807426
+Q75,Internet,143607,53181,science,1464261
+Q12052688,Aadhaar,139371,48405,rights,1433682
+Q12204,Tuberculosis,184713,53494,diseases;health,1427522
+Q544,Solar System,239036,61237,science,1414102
+Q181923,Attention deficit hyperactivity disorder,296861,83122,diseases,1319227
+Q38404,Autism,225361,61319,diseases,1316190
+Q36956,Leprosy,140137,48891,health,1272416
+Q10737,Suicide,196485,55864,diseases,1263733
+Q208166,Borderline personality disorder,181073,57896,diseases,1254710
+Q84263196,COVID-19,288499,71537,diseases;health,1212947
+Q244730,Rajya Sabha,50201,14058,rights,1166279
+Q161790,Asperger syndrome,122911,45466,diseases,1154929
+Q19939,Tiger,159486,51047,science,1133993
+Q183134,Sepsis,140301,54823,diseases,1128154
+Q51993,Ebola,205116,62371,diseases,1122229
+Q68,Computer,140868,55254,science,1095440
+Q41112,Schizophrenia,191740,58021,diseases;health,1072975
+Q39222,Rabies,107177,34814,health,1059403
+Q395,Mathematics,172404,55816,science,1051154
+Q131755,Bipolar disorder,201489,73151,diseases,1015854
+Q201989,Lyme disease,249933,86762,diseases,908899
+Q12214,Smallpox,83027,34303,diseases,899103
+Q188874,Colorectal cancer,162361,53117,diseases,896946
+Q282142,Glioblastoma,90507,28685,diseases,876803
+Q174589,Agoraphobia,47734,17373,diseases,875387
+Q12192,Pneumonia,130828,48531,diseases;health,842552
+Q217519,Bubonic plague,58602,22618,diseases,841261
+Q205764,Endometriosis,109421,45123,diseases,840191
+Q191779,Tourette syndrome,140241,49477,diseases,835076
+Q178190,Obsessive–compulsive disorder,181727,65949,diseases,780012
+Q503,Banana,139872,46530,agriculture,757518
+Q125928,Climate change,331098,63653,science,735437
+Q12199,HIV/AIDS,220010,64958,diseases;health,719772
+Q190564,Huntington's disease,151000,57328,diseases,710111
+Q118418,Antisocial personality disorder,135802,48804,diseases,639912
+Q10998,Potato,93092,32942,agriculture,636170
+Q189580,Acromegaly,41586,16005,diseases,628894
+Q7430,DNA,167581,58847,science,627075
+Q79793,Measles,124390,38883,health,616925
+Q12152,Myocardial infarction,134059,46670,diseases;health,606082
+Q477108,Constitution of India,130220,43298,rights,600982
+Q23501,Tomato,89171,29258,agriculture,587452
+Q5142470,Raynaud syndrome,33721,12750,diseases,583971
+Q129279,Dysentery,37558,16690,diseases,574335
+Q42844,Major depressive disorder,223560,66010,health,572762
+Q8486,Coffee,147063,56514,agriculture,571386
+Q11088,Coeliac disease,105691,43213,diseases,563457
+Q11575,Maize,94307,30369,agriculture,560573
+Q223102,Peritonitis,22854,10414,diseases,547581
+Q182155,Shingles,82093,28128,diseases,531537
+Q134649,Diphtheria,67514,26146,diseases,523426
+Q208414,Lymphoma,105377,22968,diseases,523304
+Q83319,Typhoid fever,99021,40138,diseases;health,518169
+Q12156,Malaria,207529,70309,health,509959
+Q178194,Cystic fibrosis,175741,67052,diseases,503031
+Q11982,Photosynthesis,111083,49414,science,500047
+Q7868,Cell (biology),117191,39497,science,498798
+Q12090,Cholera,135346,54109,health,492414
+Q199804,Chronic obstructive pulmonary disease,212549,78999,diseases;health,491835
+Q55998,Pleurisy,26712,15456,diseases,489699
+Q194101,Dwarfism,42855,22305,diseases,487703
+Q12078,Cancer,195934,75428,diseases;health,487521
+Q267907,Hypersexuality,47515,13884,diseases,486750
+Q12195,Polio,133576,48505,health,485916
+Q275459,Acute radiation syndrome,69446,29436,diseases,484987
+Q6097,Tea,94598,40800,agriculture,475573
+Q37383,Peanut,76003,23303,agriculture,474997
+Q152234,Edema,30421,15590,diseases,474025
+Q135005,Phishing,60545,18975,science,473725
+Q167178,Scabies,72984,25696,diseases,468994
+Q7944,Earthquake,85051,38775,science,464851
+Q202387,Post-traumatic stress disorder,222309,69751,diseases,464747
+Q12202,Stroke,197654,71309,health,461954
+Q154865,Botulism,91757,39591,diseases,457152
+Q558077,Williams syndrome,54787,23481,diseases,453346
+Q169,Mango,51617,15784,agriculture,452754
+Q163865,Scurvy,79637,32051,diseases,452229
+Q184627,Human papillomavirus infection,153856,48404,diseases,434505
+Q207367,Infectious mononucleosis,56446,20580,diseases,429837
+Q133244,Jaundice,56114,24740,diseases;health,426144
+Q2836,Aphasia,102050,49364,diseases,424415
+Q204933,Decapitation,80551,29913,diseases,423737
+Q154878,Toxoplasmosis,160370,57068,diseases,420655
+Q5090,Rice,99805,29473,agriculture,419658
+Q207855,Amblyopia,42146,14833,diseases,418052
+Q83030,Dementia,207325,77425,diseases;health,416637
+Q159701,Glaucoma,89887,40166,diseases;health,416193
+Q844590,Body dysmorphic disorder,43651,18650,diseases,415198
+Q22645,Smartphone,121866,51578,science,412309
+Q185034,Sickle cell disease,138309,52242,health,412264
+Q44727,Chickenpox,65143,22293,diseases,411053
+Q3342808,Coconut,116580,35352,agriculture,410925
+Q498237,Schizoid personality disorder,166353,45658,diseases,403279
+Q202849,Turner syndrome,82692,37622,diseases,398747
+Q11995,Pregnancy,153436,57235,diseases;health,398053
+Q8070,Tsunami,69315,35680,science,395690
+Q180614,Melanoma,161393,53003,diseases,394142
+Q1072,Heart,146315,77533,science,391509
+Q9121,Atom,129556,52861,science,390231
+Q48318,Urea,64808,29233,agriculture,386047
+Q42562,Turmeric,36712,14751,agriculture,383996
+Q81375,Chickpea,47996,16977,agriculture,383363
+Q332062,Sorghum,58082,12417,agriculture,380332
+Q41861,Hypertension,138922,40014,diseases;health,379032
+Q43084,Black pepper,48788,22792,agriculture,378795
+Q188605,Emphysema,44558,18764,diseases,378407
+Q8092,Tropical cyclone,216268,63761,science,373541
+Q183560,Intellectual disability,123738,56760,diseases,370686
+Q30953,Dengue fever,77969,25739,diseases;health,368919
+Q844717,Spina bifida,89839,34788,diseases,368515
+Q41571,Epilepsy,172990,69561,health,366939
+Q12725,Electricity,87474,43205,science,366785
+Q15645384,Wheat,144177,41172,agriculture,362386
+Q12198,Sexually transmitted infection,97156,37663,diseases,360236
+Q192309,Tinnitus,88610,26311,diseases,360169
+Q202758,Hypoglycemia,67285,30692,diseases,359287
+Q12206,Diabetes,145998,49224,health,359010
+Q1063,Evolution,248196,70294,science,358975
+Q193840,Asphyxia,26895,11003,diseases,358628
+Q189561,Narcolepsy,78700,34990,diseases,357694
+Q33741,Lightning,141449,56232,science,356914
+Q11006,Soybean,144747,56127,agriculture,355271
+Q2840,Influenza,118432,65960,diseases;health,354313
+Q3968,Algebra,142170,42402,science,351863
+Q622527,Self-harm,102609,35181,diseases,348045
+Q131226,Lentil,39806,20267,agriculture,347940
+Q11094,Hashimoto's thyroiditis,114697,45248,diseases,346246
+Q958797,Scleroderma,42301,12643,diseases,346162
+Q14625808,Cardamom,35483,16059,agriculture,342109
+Q41478,Hemorrhoid,60167,22041,diseases,341873
+Q15326,Alcoholism,169165,57952,diseases;health,338161
+Q83931,Locust,58587,21095,agriculture,337428
+Q8087,Geometry,110687,35083,science,331117
+Q168403,Myopia,90892,27306,diseases,329406
+Q133780,Plague (disease),35547,17335,diseases,329002
+Q168805,Gangrene,28765,11447,diseases,328472
+Q133076,Hernia,49454,22873,diseases,325311
+Q492038,Human brain,176786,77443,science,324855
+Q950511,Résumé,22432,13968,money,324649
+Q23485,Onion,74447,26642,agriculture,324317
+Q16501,Hypothyroidism,76845,32192,diseases;health,321965
+Q216866,Conjoined twins,80415,35522,diseases,317825
+Q229058,ISRO,222873,59200,science,314687
+Q62736,Osteoarthritis,137427,35201,diseases,311935
+Q199615,Encephalitis,30035,8636,diseases,311790
+Q181754,Heart failure,149860,56955,diseases;health,307268
+Q509122,Avoidant personality disorder,45607,20828,diseases,306191
+Q644318,Vasculitis,33501,7740,diseases,305812
+Q40878,Diarrhea,91003,33235,diseases;health,305666
+Q213600,Sleep apnea,105263,33380,diseases,298538
+Q65049774,Chandrayaan-3,100875,29164,science,292672
+Q47912,Lung cancer,94919,46624,diseases,287633
+Q339221,Gynecomastia,65579,29244,diseases,286054
+Q461486,Heterochromia,28209,11552,diseases,283956
+Q24949969,Unified Payments Interface,186028,60725,rights,283571
+Q12135,Mental disorder,206068,78094,diseases,279647
+Q42967,Monsoon,55763,21912,agriculture,279215
+Q181257,Prostate cancer,94185,44296,diseases,275987
+Q1036696,Hypothermia,63885,26897,diseases,275549
+Q11457,Cotton,120598,55425,agriculture,275258
+Q209647,Delirium tremens,35035,15305,diseases,274239
+Q5445,Anemia,88410,26331,health,271645
+Q36940,Sugarcane,87065,38376,agriculture,271522
+Q3260656,"Mahatma Gandhi National Rural Employment Guarantee Act, 2005",98334,37006,rights,268896
+Q101971,Wart,43944,15260,diseases,266925
+Q1869874,Insomnia,131411,46381,diseases,266506
+Q565276,Sciatica,47514,18504,diseases,266488
+Q152401,Foot-and-mouth disease,95531,38155,diseases,264117
+Q460591,Decompression sickness,151743,71635,diseases,262498
+Q12171,Menstruation,66701,23808,health,261378
+Q154430,Anxiety,98372,35174,diseases,259285
+Q167844,Conjunctivitis,38410,16454,diseases,258886
+Q9649,Human digestive system,70121,44703,science,258793
+Q778502,Vaginal discharge,29029,15150,diseases,257647
+Q7873,Blood,60716,32752,science,256883
+Q3123403,Elections in India,88136,20642,rights,256035
+Q916280,Restless legs syndrome,79370,24332,diseases,255018
+Q12174,Obesity,191311,57335,health,253790
+Q159557,Coma,52995,23956,diseases,253717
+Q35865,Inflation,135501,67427,money,252129
+Q161380,Credit card,140293,75416,money,252050
+Q270673,Personality disorder,142802,57456,diseases,250465
+Q27679782,Goods and Services Tax (India),75965,30534,rights,246132
+Q8452,Abortion,211592,55842,diseases,244459
+Q184674,Erectile dysfunction,71589,24968,diseases,241259
+Q134003,Haemophilia,67180,27466,diseases,240417
+Q213373,Ataxia,57815,22694,diseases,237591
+Q180762,Angina,60569,26526,diseases,235930
+Q189389,Aneurysm,50951,20486,diseases,234960
+Q35869,Asthma,95843,42751,health,234374
+Q475000,Stock market,74478,39801,money,233887
+Q161801,SIDS,62098,19475,diseases,233630
+Q12705,Renewable energy,211552,59257,science,233373
+Q185935,Mania,53244,21659,diseases,230906
+Q100732653,Long COVID,95418,32779,diseases,230842
+Q178790,Trade union,87094,33361,money,229905
+Q156537,Domestic violence,351496,107660,diseases,229305
+Q3345485,Fundamental rights in India,71407,42759,rights,226313
+Q12125,Common cold,60366,18556,diseases,225946
+Q57751738,Coronavirus,97174,32878,diseases,223632
+Q448310,Seborrhoeic dermatitis,37781,15362,diseases,221119
+Q608259,Trichotillomania,46532,17847,diseases,220507
+Q8084905,Autoimmune disease,72702,29785,diseases,219328
+Q484447,Mung bean,52669,22792,agriculture,218399
+Q168800,Anaphylaxis,71833,25850,diseases,217117
+Q133823,Migraine,115282,37489,diseases,217024
+Q501829,Gigantism,20507,7937,diseases,214953
+Q187440,Hives,54543,25591,diseases,213360
+Q3025883,Type 2 diabetes,108067,29418,diseases,213341
+Q935129,Postpartum depression,161102,69407,health,213005
+Q243257,Chikungunya,61309,19711,diseases;health,211278
+Q221159,Schistosomiasis,99503,45333,diseases,209727
+Q189331,Arrhythmia,44098,23627,diseases,209307
+Q185325,Cardiopulmonary resuscitation,140878,45638,health,207998
+Q61866751,Pradhan Mantri Kisan Samman Nidhi,11115,1880,agriculture,206803
+Q3908516,Entrepreneurship,132027,59630,money,205293
+Q127724,Cataract,36868,21299,health,202182
+Q223867,Brain death,28231,12858,diseases,200601
+Q15401700,Permanent account number,21536,12366,rights,200330
+Q201424,Nuclear warfare,127143,70457,diseases,199848
+Q124407,Type 1 diabetes,133985,59000,diseases,198846
+Q110315,Lead poisoning,215885,79698,diseases,198536
+Q389735,Cardiovascular disease,150302,43012,diseases,198188
+Q10686316,Vertigo,42978,16572,diseases,198105
+Q43183,Insurance,123956,81292,money,197716
+Q1368943,Intracerebral hemorrhage,47492,17298,diseases,197285
+Q130741,Hallucination,74759,30828,diseases,196657
+Q128581,Breast cancer,148243,63244,diseases;health,194259
+Q6853,Hepatitis B,94931,33596,diseases;health,193919
+Q203601,Pneumothorax,69558,34546,diseases,193893
+Q164655,Abscess,36000,13077,diseases,192905
+Q183129,Water pollution,62420,24622,science,192835
+Q229256,Dermatitis,70273,22957,diseases,191150
+Q81867,Albinism,76812,35694,diseases,190676
+Q38933,Fever,86608,24161,diseases,188212
+Q125367,Carbon monoxide poisoning,107152,39065,diseases,187635
+Q506616,Drowning,129220,58447,diseases,187274
+Q174876,Breastfeeding,260600,102679,health,187111
+Q696490,Panic attack,69379,30455,diseases,184777
+Q544006,Anxiety disorder,79888,28487,health,183204
+Q79928,Acne,171721,65080,diseases,182298
+Q745832,Stillbirth,60568,20783,diseases,178250
+Q177708,Menopause,129300,54748,diseases,177603
+Q500816,Polyendocrine metabolic ovarian syndrome,71336,33953,diseases;health,177602
+Q127076,Vomiting,47939,16709,diseases,177473
+Q185137,Thalassemia,77057,28364,diseases;health,177466
+Q3184856,Substance abuse,105418,41797,diseases,174805
+Q181032,Neurosis,105818,52517,diseases,174556
+Q193889,Ascites,27901,11956,diseases,173598
+Q153356,Chlamydia,48298,15121,diseases,172394
+Q160796,Delirium,104234,41472,diseases,172249
+Q166231,Infection,119418,58833,diseases,171688
+Q4539,Cooperative,138249,77992,money,171397
+Q501561,Pericarditis,29798,11268,diseases,171044
+Q281928,Social anxiety disorder,90778,32679,diseases,170212
+Q12167,Malnutrition,182992,67367,diseases;health,169980
+Q47041,Biodiversity,181585,56845,science,168231
+Q178623,Kidney stone disease,135864,51360,diseases;health,167304
+Q29137,Cybercrime,95346,42992,science,166426
+Q1229994,Paranoia,39337,20313,diseases,165101
+Q748309,Problem gambling,69215,30460,diseases,164240
+Q186676,Stuttering,67432,31127,diseases,164232
+Q1216998,Neoplasm,58316,22463,diseases,163412
+Q221441,Pellagra,45750,21136,diseases,162976
+Q840143,Streptococcal pharyngitis,33197,9983,diseases,162047
+Q83323,Fertilizer,175404,48673,agriculture,160983
+Q28693,Miscarriage,114041,38533,diseases,160495
+Q164778,Rotavirus,90875,25403,diseases,158827
+Q81041,Water cycle,43806,18412,science,156159
+Q20579501,Transsexual,95845,40546,diseases,154698
+Q373822,Eating disorder,225658,85977,diseases,154117
+Q624497,Altitude sickness,49081,22108,diseases,154008
+Q836356,Croup,28333,12877,diseases,153911
+Q80962,Animal husbandry,74982,33443,agriculture,152324
+Q8068,Flood,70099,37437,science,151944
+Q220989,Nystagmus,43697,15845,diseases,151314
+Q1128431,Vaginismus,30034,11555,diseases,148951
+Q184084,Thiamine deficiency,59374,25349,diseases,148137
+Q68104,Reservation in India,90483,34754,rights,147919
+Q169940,Deforestation,188294,65790,science,147363
+Q41171,Unemployment,148229,76442,money,147074
+Q9687,Traffic collision,115477,48109,diseases,145487
+Q205972,Alcohol intoxication,51498,17107,diseases,145415
+Q103177,SARS,64189,20265,diseases,144095
+Q935781,Hyperhidrosis,38703,14812,diseases,143924
+Q55604588,Ayushman Bharat Yojana,41067,9740,rights,143800
+Q201180,Varicose veins,46143,18444,diseases,142170
+Q134859,Whooping cough,49215,15408,diseases,141736
+Q107211,Jute,28997,12286,agriculture,141168
+Q468787,Hematoma,8522,3368,diseases,140965
+Q684924,Rheumatism,11362,4252,diseases,140710
+Q2732840,Gram panchayat,13126,4515,rights,139712
+Q180007,Syncope (medicine),58553,29800,diseases,139553
+Q160105,Cervical cancer,123914,38903,health,139230
+Q178061,Shock (circulatory),51754,23397,diseases,138184
+Q180388,Waste management,92324,41516,science,135148
+Q692077,Nevus,13549,5475,diseases,135030
+Q853930,Starvation,34816,15008,diseases,134004
+Q18175130,Swachh Bharat Mission,85605,29912,rights,132886
+Q1350326,Frostbite,37697,16216,diseases,132566
+Q261327,Thrombosis,49398,19135,diseases,131705
+Q222634,Cleft lip and cleft palate,98674,40759,diseases,131563
+Q959606,Compound interest,19078,13989,money,130690
+Q388626,Sleepwalking,55456,25354,diseases,129917
+Q81938,Pain,107223,41307,diseases,129755
+Q181391,Hair loss,52773,24916,diseases,129631
+Q326921,Concussion,122481,44968,diseases,128422
+Q281490,Urinary incontinence,74229,30300,diseases,126715
+Q1285406,Indian passport,77651,17953,rights,126709
+Q791974,Mutual fund,32507,22089,money,126327
+Q207334,Hangover,60269,26139,diseases,126142
+Q170518,Burn,89097,32402,diseases,125440
+Q478389,Kyphosis,21055,9600,diseases,125205
+Q122224,Birth control,157909,48003,health,124907
+Q58952,Hiccup,29560,10397,diseases,124571
+Q193607,Idiot,17576,6295,diseases,123339
+Q133772,Tooth decay,128806,52744,diseases,120975
+Q153861,Tularemia,34912,14018,diseases,119637
+Q192102,Skin cancer,60484,23143,diseases,119488
+Q40015,Solar energy,77478,34855,science,119402
+Q166019,Bleeding,21955,12570,diseases,119235
+Q42982,Allergy,132147,46232,diseases,119219
+Q188008,Shortness of breath,53765,20637,diseases,118814
+Q131327,Homelessness,243506,109980,diseases,117718
+Q632559,Pigeon pea,74030,20937,agriculture,117423
+Q626608,Life insurance,52968,36275,money,116022
+Q8161,Tax,81381,37741,money,115958
+Q206060,Scar,54277,19502,diseases,115708
+Q22222755,Skill India,9060,4953,rights,113571
+Q327988,Occupational burnout,117787,41734,diseases,113450
+Q220783,Arachnophobia,23312,8360,diseases,113031
+Q506659,Benign prostatic hyperplasia,112140,27557,diseases,109185
+Q275419,Hypotension,48305,15484,diseases,108508
+Q162272,Viral hemorrhagic fever,25451,10607,diseases,107289
+Q697117,Disc herniation,58668,26100,diseases,106740
+Q591305,Indian elephant,40810,19357,science,106624
+Q276469,Blister,15269,8626,diseases,106572
+Q1381652,Oral rehydration therapy,48176,20453,health,106333
+Q552348,Eclampsia,52199,19676,diseases,105788
+Q852163,Low back pain,119129,43854,diseases,105336
+Q647099,Hemoptysis,18340,5045,diseases,105247
+Q132580,Recycling,141690,62305,science,105013
+Q43059,Drought,81996,30926,agriculture,104568
+Q9690,Fatigue,121601,25029,diseases,104220
+Q64513386,Bulimia,80982,31071,diseases,103785
+Q7212330,Tobacco smoking,133584,50221,health,103627
+Q66055,Fraction,69689,50791,science,103062
+Q183425,Abdominal pain,46486,15609,diseases,102585
+Q1143900,Panchayati raj in India,30762,17164,rights,101728
+Q43987,Avian influenza,60895,23920,diseases,101559
+Q3345045,Literacy in India,67170,28128,science,100984
+Q157661,Hepatitis A,53546,15438,diseases;health,100443
+Q210975,Mycoplasma,42043,10429,diseases,99832
+Q736715,Chronic kidney disease,95111,33661,health,99166
+Q194041,Phenylketonuria,70449,25953,diseases,99021
+Q92251,Noise pollution,122670,54597,diseases,98381
+Q186228,Minimum wage,154590,64723,money,97493
+Q272436,Allergic rhinitis,62449,27016,diseases,97389
+Q245319,Midday Meal Scheme,42425,17900,rights,97322
+Q737460,Visual impairment,96818,46046,diseases,96930
+Q520127,Periodontal disease,82729,35814,diseases,96500
+Q86,Headache,84539,32578,diseases,96036
+Q382370,Mpox,96148,28593,diseases,95862
+Q50840653,Pearl millet,26666,11130,agriculture,95271
+Q337554,Heat stroke,30459,15137,diseases;health,94315
+Q156223,Pension,87475,44002,money,94173
+Q11453,Irrigation,85412,47894,agriculture,93568
+Q2138622,Nutrition,38142,20821,science,93300
+Q131656,Pesticide,101213,39344,agriculture,92865
+Q17085657,Pradhan Mantri Awas Yojana,15803,8928,rights,92011
+Q574491,Bruise,25161,13125,diseases,91257
+Q468433,Anosmia,43821,11911,diseases,90979
+Q142807,Floater,33606,15219,diseases,90598
+Q275466,Embolism,9187,5278,diseases,89029
+Q504781,Brassica juncea,21012,6002,agriculture,88396
+Q11229,Percentage,22173,13941,science,86991
+Q2725604,"Right to Information Act, 2005",37298,14942,rights,86633
+Q133981,First aid,48571,27200,health,86548
+Q194290,Dehydration,35492,11471,diseases;health,86520
+Q244404,Electrical injury,54608,28318,diseases,86501
+Q131749,Anorexia,178144,70439,diseases,86308
+Q689985,Lipoma,29394,8905,diseases,85073
+Q741713,Panic disorder,85136,33161,diseases,84624
+Q537297,Heartburn,35743,16119,diseases,84616
+Q187882,Freckle,11107,5335,diseases,83887
+Q932258,Finger millet,34715,18373,agriculture,83783
+Q6452285,Ulcer (dermatology),12554,7391,diseases,83255
+Q220551,Diabetes insipidus,39231,14866,diseases,83054
+Q1194557,Laryngitis,27117,12312,diseases,82923
+Q1143025,Oral cancer,82776,31266,health,82913
+Q17077477,Ration card (India),26808,14028,rights,82730
+Q718113,Weight loss,54401,15803,diseases,82258
+Q373597,Hematuria,30066,16316,diseases,80836
+Q176353,Beekeeping,96544,42182,agriculture,80430
+Q318005,Nocturnal enuresis,56536,23620,diseases,80336
+Q223907,Tremor,38628,20537,diseases,80217
+Q3100540,Green Revolution in India,19422,10404,agriculture,79362
+Q165647,Organic farming,176200,79300,agriculture,77809
+Q192579,Jet lag,47319,22060,diseases,77383
+Q17633938,Pradhan Mantri Jan Dhan Yojana,16885,6303,rights,77149
+Q179399,Infertility,87347,34750,diseases,76889
+Q466475,Trance,49802,28852,diseases,75412
+Q4138762,Vitamin D deficiency,63259,23660,health,75084
+Q65090154,Pradhan Mantri Fasal Bima Yojana,15413,9923,agriculture,74708
+Q622604,Pyromania,23469,11465,diseases,74610
+Q649717,Sunburn,57290,22731,diseases,73920
+Q319595,Presbyopia,33052,14356,diseases,73852
+Q186892,Claustrophobia,29766,22562,diseases,72935
+Q3153794,Interest,1199,1092,money,72924
+Q68854,Snakebite,93090,39587,diseases;health,71123
+Q653200,Flat feet,25009,12845,diseases,71045
+Q7202090,Plastic pollution,173174,68333,science,70169
+Q36855,Swine influenza,84484,34859,diseases,70045
+Q1419347,Postpartum infections,40747,18403,diseases,69668
+Q804521,Bacterial vaginosis,57098,15311,diseases,69224
+Q184753,Wound,52727,28637,diseases,66222
+Q334911,Health insurance,100718,52830,money,66173
+Q191258,Crop rotation,44436,22323,agriculture,65458
+Q192995,Vaccination,100410,35705,health,64256
+Q18124504,Digital India,17976,7260,rights,63874
+Q199602,Itch,34738,14625,diseases,63650
+Q189539,Loan,19251,10155,money,63501
+Q738292,Japanese encephalitis,39226,14992,health,63204
+Q33525,Carcinoma,31655,15446,diseases,62581
+Q19315768,Sukanya Samriddhi Account,20736,8379,rights,62170
+Q1229911,Food security,169018,72779,agriculture,62003
+Q676459,Bank account,6623,4198,money,61774
+Q21698220,Antimicrobial resistance,232878,90316,health,61746
+Q954674,Iron-deficiency anemia,64335,28289,health,61536
+Q68833,Bone fracture,51833,22403,diseases,60741
+Q114085,Rhinitis,34664,11878,diseases,60463
+Q202013,Nosebleed,33959,14365,diseases,60086
+Q693058,Chest pain,67440,31433,diseases,57162
+Q816422,Dysmenorrhea,48732,18273,diseases,56990
+Q16408,Bad breath,47890,27524,diseases,55322
+Q846227,Antiviral drug,67185,31101,diseases,55162
+Q4698355,Air pollution in India,116445,21245,science,55055
+Q19359283,DigiLocker,14563,5381,rights,54854
+Q19803580,Premiership of Narendra Modi,177877,51350,rights,54740
+Q653197,Rash,18759,3772,diseases,52966
+Q1194496,Scrub typhus,29468,9331,health,52778
+Q159421,Savings account,7844,4272,money,52748
+Q19600468,Beti Bachao Beti Padhao,23717,7290,rights,52404
+Q835061,Mastitis,48102,22582,diseases,52230
+Q188506,Online banking,47700,24696,money,51704
+Q926217,Microfinance,111788,66702,money,50904
+Q12133,Deafness,18814,9285,diseases,49744
+Q14096331,Dairy farming,78706,46208,agriculture,49619
+Q3180893,"Right of Children to Free and Compulsory Education Act, 2009",33480,18026,rights,47969
+Q13114450,"Protection of Children from Sexual Offences Act, 2012",26536,9560,rights,47955
+Q2046113,Visceral leishmaniasis,80439,26594,health,47879
+Q1109680,Small business,65609,39542,money,47664
+Q209789,Belching,22068,8157,diseases,47375
+Q574360,Spasm,6505,2110,diseases,47269
+Q746694,Drip irrigation,26261,17446,agriculture,47162
+Q552461,Hand washing,76807,29645,health,45771
+Q16056283,Child marriage in India,37172,19384,rights,45563
+Q7758678,Nyctalopia,10852,5421,diseases,45344
+Q17052027,Dowry system in India,52020,21257,rights,44500
+Q246068,Cysticercosis,58161,19738,diseases,43935
+Q192100,Lymphatic filariasis,42311,19963,health,42580
+Q177254,Farsightedness,23698,9967,diseases,41016
+Q19883606,Atal Pension Yojana,12406,4071,rights,39839
+Q889503,Soil erosion,127376,31809,agriculture,38234
+Q205835,Snoring,59163,32912,diseases,37743
+Q676191,Vaginitis,31758,12729,diseases,37248
+Q2715913,Fall armyworm,51867,21035,agriculture,35601
+Q2723740,Income tax in India,28204,13708,rights,35306
+Q16238202,"Protection of Women from Domestic Violence Act, 2005",18253,9374,rights,35277
+Q272741,Adenoma,13035,7844,diseases,33945
+Q185089,Acidosis,11808,6993,diseases,33209
+Q24908602,Pradhan Mantri Ujjwala Yojana,22092,5602,rights,32629
+Q7628806,Stunted growth,80206,32862,health,31987
+Q85765724,Jal Jeevan Mission,17394,4733,rights,31001
+Q326643,Hepatitis E,64730,18739,diseases,30526
+Q5453097,First information report,4102,1899,rights,30309
+Q3610538,Public interest litigation in India,26442,18072,rights,29487
+Q470747,Sprain,27866,11112,diseases,29285
+Q2724674,Self-help group (finance),7087,3918,money,27926
+Q193918,Boil (infection),13426,5618,diseases,27627
+Q19895373,Pradhan Mantri Jeevan Jyoti Bima Yojana,11569,5507,rights,26498
+Q60901,Public Distribution System (India),68027,37421,agriculture,26382
+Q143925,Toothache,92434,47665,diseases,26199
+Q66809767,"Consumer Protection Act, 2019",8353,3380,rights,25630
+Q202080,Soil fertility,63475,19962,agriculture,25410
+Q193078,Injury in humans,60653,28248,diseases,24720
+Q8071861,Zika fever,134240,36568,diseases,24570
+Q850171,Job interview,183573,94711,money,22767
+Q1428431,Integrated Child Development Services,13523,5200,rights,21163
+Q19883848,Pradhan Mantri Suraksha Bima Yojana,10812,3451,rights,20075
+Q55379706,Minimum support price (India),26506,12144,agriculture,19935
+Q61357997,Startup India,8943,3508,rights,19829
+Q15056197,"National Food Security Act, 2013",36645,19926,rights,19609
+Q525309,Integrated pest management,72139,29516,agriculture,18416
+Q324509,Joint dislocation,38695,15449,diseases,17303
+Q13114470,Lok Adalat,13136,7180,rights,16359
+Q194435,Vitamin deficiency,50353,12382,diseases,16201
+Q3308829,Prenatal care,44039,20113,health,16172
+Q3345469,Directive Principles in India,29236,16336,rights,15849
+Q2006818,Skeletal muscle cramp,19283,7264,diseases,15265
+Q640285,Time deposit,5657,2378,money,13436
+Q3525860,Personal budget,8357,4833,money,9257
+Q6416396,Kisan Credit Card,2423,1307,agriculture,7210
+Q19898423,Soil Health Card Scheme,4165,1931,agriculture,3876
+Q17101973,Elector's Photo Identity Card,16702,4877,rights,0
