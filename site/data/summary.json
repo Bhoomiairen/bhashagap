@@ -1,14 +1,14 @@
 {
  "meta": {
-  "run_at": "2026-11-02T12:19:21",
+  "run_at": "2026-12-03T03:38:26",
   "demo": false,
-  "period_start": "202511",
-  "period_end": "202610",
-  "api_requests": "10012",
-  "topics": 509,
-  "articles": 4293,
-  "missingPairs": 6905,
-  "pairs": 11198,
+  "period_start": "202512",
+  "period_end": "202611",
+  "api_requests": "10054",
+  "topics": 508,
+  "articles": 4315,
+  "missingPairs": 6861,
+  "pairs": 11176,
   "languages": 22
  },
  "languages": [
@@ -18,18 +18,18 @@
    "native": "বাংলা",
    "script": "Bengali",
    "speakers": 97.2,
-   "topics": 509,
-   "present": 376,
-   "missing": 133,
-   "stubs": 170,
-   "substantial": 206,
-   "coverage": 0.739,
-   "demandCoverage": 0.846,
-   "depth": 0.315,
-   "fresh": 0.644,
-   "views": 856599,
-   "access": 27.9,
-   "speakersPerArticle": 258511.0
+   "topics": 508,
+   "present": 380,
+   "missing": 128,
+   "stubs": 171,
+   "substantial": 209,
+   "coverage": 0.748,
+   "demandCoverage": 0.853,
+   "depth": 0.318,
+   "fresh": 0.697,
+   "views": 815988,
+   "access": 28.2,
+   "speakersPerArticle": 255789.0
   },
   {
    "code": "kn",
@@ -37,18 +37,18 @@
    "native": "ಕನ್ನಡ",
    "script": "Kannada",
    "speakers": 43.7,
-   "topics": 509,
-   "present": 267,
-   "missing": 242,
-   "stubs": 90,
-   "substantial": 177,
-   "coverage": 0.525,
-   "demandCoverage": 0.647,
-   "depth": 0.389,
+   "topics": 508,
+   "present": 269,
+   "missing": 239,
+   "stubs": 91,
+   "substantial": 178,
+   "coverage": 0.53,
+   "demandCoverage": 0.649,
+   "depth": 0.388,
    "fresh": 1.0,
-   "views": 510762,
-   "access": 24.4,
-   "speakersPerArticle": 163670.0
+   "views": 396906,
+   "access": 24.6,
+   "speakersPerArticle": 162454.0
   },
   {
    "code": "hi",
@@ -56,18 +56,18 @@
    "native": "हिन्दी",
    "script": "Devanagari",
    "speakers": 528.3,
-   "topics": 509,
-   "present": 452,
-   "missing": 57,
-   "stubs": 235,
+   "topics": 508,
+   "present": 453,
+   "missing": 55,
+   "stubs": 236,
    "substantial": 217,
-   "coverage": 0.888,
-   "demandCoverage": 0.935,
-   "depth": 0.255,
-   "fresh": 0.458,
-   "views": 2773799,
-   "access": 23.7,
-   "speakersPerArticle": 1168805.0
+   "coverage": 0.892,
+   "demandCoverage": 0.936,
+   "depth": 0.253,
+   "fresh": 0.503,
+   "views": 2632742,
+   "access": 23.6,
+   "speakersPerArticle": 1166225.0
   },
   {
    "code": "ta",
@@ -75,16 +75,16 @@
    "native": "தமிழ்",
    "script": "Tamil",
    "speakers": 69.0,
-   "topics": 509,
+   "topics": 508,
    "present": 384,
-   "missing": 125,
+   "missing": 124,
    "stubs": 190,
    "substantial": 194,
-   "coverage": 0.754,
-   "demandCoverage": 0.816,
-   "depth": 0.278,
-   "fresh": 0.591,
-   "views": 731992,
+   "coverage": 0.756,
+   "demandCoverage": 0.814,
+   "depth": 0.276,
+   "fresh": 0.62,
+   "views": 661565,
    "access": 22.4,
    "speakersPerArticle": 179688.0
   },
@@ -94,17 +94,17 @@
    "native": "తెలుగు",
    "script": "Telugu",
    "speakers": 81.1,
-   "topics": 509,
+   "topics": 508,
    "present": 377,
-   "missing": 132,
-   "stubs": 249,
-   "substantial": 128,
-   "coverage": 0.741,
-   "demandCoverage": 0.889,
-   "depth": 0.175,
-   "fresh": 0.623,
-   "views": 401226,
-   "access": 16.1,
+   "missing": 131,
+   "stubs": 247,
+   "substantial": 130,
+   "coverage": 0.742,
+   "demandCoverage": 0.89,
+   "depth": 0.178,
+   "fresh": 0.658,
+   "views": 365957,
+   "access": 16.2,
    "speakersPerArticle": 215119.0
   },
   {
@@ -113,18 +113,18 @@
    "native": "മലയാളം",
    "script": "Malayalam",
    "speakers": 34.8,
-   "topics": 509,
-   "present": 316,
-   "missing": 193,
-   "stubs": 170,
-   "substantial": 146,
-   "coverage": 0.621,
-   "demandCoverage": 0.76,
-   "depth": 0.221,
-   "fresh": 0.43,
-   "views": 462571,
-   "access": 15.1,
-   "speakersPerArticle": 110127.0
+   "topics": 508,
+   "present": 319,
+   "missing": 189,
+   "stubs": 174,
+   "substantial": 145,
+   "coverage": 0.628,
+   "demandCoverage": 0.767,
+   "depth": 0.22,
+   "fresh": 0.498,
+   "views": 412690,
+   "access": 15.2,
+   "speakersPerArticle": 109091.0
   },
   {
    "code": "gu",
@@ -132,37 +132,18 @@
    "native": "ગુજરાતી",
    "script": "Gujarati",
    "speakers": 55.5,
-   "topics": 509,
+   "topics": 508,
    "present": 114,
-   "missing": 395,
+   "missing": 394,
    "stubs": 49,
    "substantial": 65,
    "coverage": 0.224,
-   "demandCoverage": 0.377,
-   "depth": 0.347,
-   "fresh": 0.561,
-   "views": 199985,
+   "demandCoverage": 0.38,
+   "depth": 0.346,
+   "fresh": 0.596,
+   "views": 173340,
    "access": 11.8,
    "speakersPerArticle": 486842.0
-  },
-  {
-   "code": "or",
-   "name": "Odia",
-   "native": "ଓଡ଼ିଆ",
-   "script": "Odia",
-   "speakers": 37.5,
-   "topics": 509,
-   "present": 314,
-   "missing": 195,
-   "stubs": 246,
-   "substantial": 68,
-   "coverage": 0.617,
-   "demandCoverage": 0.777,
-   "depth": 0.132,
-   "fresh": 0.538,
-   "views": 78796,
-   "access": 8.9,
-   "speakersPerArticle": 119427.0
   },
   {
    "code": "sd",
@@ -170,37 +151,37 @@
    "native": "سنڌي",
    "script": "Perso-Arabic",
    "speakers": 2.8,
-   "topics": 509,
-   "present": 127,
-   "missing": 382,
-   "stubs": 96,
-   "substantial": 31,
-   "coverage": 0.25,
-   "demandCoverage": 0.411,
-   "depth": 0.159,
-   "fresh": 0.622,
-   "views": 13797,
-   "access": 8.0,
-   "speakersPerArticle": 22047.0
+   "topics": 508,
+   "present": 132,
+   "missing": 376,
+   "stubs": 95,
+   "substantial": 37,
+   "coverage": 0.26,
+   "demandCoverage": 0.421,
+   "depth": 0.181,
+   "fresh": 0.636,
+   "views": 10485,
+   "access": 9.7,
+   "speakersPerArticle": 21212.0
   },
   {
-   "code": "mr",
-   "name": "Marathi",
-   "native": "मराठी",
-   "script": "Devanagari",
-   "speakers": 83.0,
-   "topics": 509,
-   "present": 229,
-   "missing": 280,
-   "stubs": 159,
+   "code": "or",
+   "name": "Odia",
+   "native": "ଓଡ଼ିଆ",
+   "script": "Odia",
+   "speakers": 37.5,
+   "topics": 508,
+   "present": 313,
+   "missing": 195,
+   "stubs": 243,
    "substantial": 70,
-   "coverage": 0.45,
-   "demandCoverage": 0.594,
-   "depth": 0.152,
-   "fresh": 0.349,
-   "views": 587137,
-   "access": 7.6,
-   "speakersPerArticle": 362445.0
+   "coverage": 0.616,
+   "demandCoverage": 0.778,
+   "depth": 0.131,
+   "fresh": 0.578,
+   "views": 70485,
+   "access": 9.0,
+   "speakersPerArticle": 119808.0
   },
   {
    "code": "ur",
@@ -208,18 +189,37 @@
    "native": "اردو",
    "script": "Perso-Arabic",
    "speakers": 50.8,
-   "topics": 509,
-   "present": 309,
-   "missing": 200,
-   "stubs": 263,
+   "topics": 508,
+   "present": 311,
+   "missing": 197,
+   "stubs": 265,
    "substantial": 46,
-   "coverage": 0.607,
-   "demandCoverage": 0.762,
-   "depth": 0.093,
-   "fresh": 0.57,
-   "views": 146270,
+   "coverage": 0.612,
+   "demandCoverage": 0.766,
+   "depth": 0.092,
+   "fresh": 0.582,
+   "views": 122659,
    "access": 7.6,
-   "speakersPerArticle": 164401.0
+   "speakersPerArticle": 163344.0
+  },
+  {
+   "code": "mr",
+   "name": "Marathi",
+   "native": "मराठी",
+   "script": "Devanagari",
+   "speakers": 83.0,
+   "topics": 508,
+   "present": 229,
+   "missing": 279,
+   "stubs": 159,
+   "substantial": 70,
+   "coverage": 0.451,
+   "demandCoverage": 0.594,
+   "depth": 0.151,
+   "fresh": 0.384,
+   "views": 506281,
+   "access": 7.6,
+   "speakersPerArticle": 362445.0
   },
   {
    "code": "pa",
@@ -227,18 +227,18 @@
    "native": "ਪੰਜਾਬੀ",
    "script": "Gurmukhi",
    "speakers": 33.1,
-   "topics": 509,
-   "present": 239,
-   "missing": 270,
-   "stubs": 176,
+   "topics": 508,
+   "present": 241,
+   "missing": 267,
+   "stubs": 178,
    "substantial": 63,
-   "coverage": 0.47,
-   "demandCoverage": 0.606,
-   "depth": 0.131,
-   "fresh": 0.259,
-   "views": 77694,
+   "coverage": 0.474,
+   "demandCoverage": 0.609,
+   "depth": 0.133,
+   "fresh": 0.299,
+   "views": 65973,
    "access": 6.5,
-   "speakersPerArticle": 138494.0
+   "speakersPerArticle": 137344.0
   },
   {
    "code": "as",
@@ -246,18 +246,18 @@
    "native": "অসমীয়া",
    "script": "Bengali",
    "speakers": 15.3,
-   "topics": 509,
-   "present": 172,
-   "missing": 337,
-   "stubs": 115,
+   "topics": 508,
+   "present": 173,
+   "missing": 335,
+   "stubs": 116,
    "substantial": 57,
-   "coverage": 0.338,
-   "demandCoverage": 0.51,
-   "depth": 0.204,
-   "fresh": 0.605,
-   "views": 183586,
-   "access": 6.2,
-   "speakersPerArticle": 88953.0
+   "coverage": 0.341,
+   "demandCoverage": 0.512,
+   "depth": 0.208,
+   "fresh": 0.642,
+   "views": 163732,
+   "access": 6.3,
+   "speakersPerArticle": 88439.0
   },
   {
    "code": "ne",
@@ -265,16 +265,16 @@
    "native": "नेपाली",
    "script": "Devanagari",
    "speakers": 2.9,
-   "topics": 509,
+   "topics": 508,
    "present": 186,
-   "missing": 323,
+   "missing": 322,
    "stubs": 144,
    "substantial": 42,
-   "coverage": 0.365,
-   "demandCoverage": 0.523,
-   "depth": 0.117,
+   "coverage": 0.366,
+   "demandCoverage": 0.526,
+   "depth": 0.118,
    "fresh": 0.468,
-   "views": 69139,
+   "views": 59579,
    "access": 5.1,
    "speakersPerArticle": 15591.0
   },
@@ -284,17 +284,17 @@
    "native": "संस्कृतम्",
    "script": "Devanagari",
    "speakers": 0.02,
-   "topics": 509,
+   "topics": 508,
    "present": 75,
-   "missing": 434,
+   "missing": 433,
    "stubs": 55,
    "substantial": 20,
-   "coverage": 0.147,
-   "demandCoverage": 0.302,
-   "depth": 0.15,
-   "fresh": 0.213,
-   "views": 11489,
-   "access": 3.1,
+   "coverage": 0.148,
+   "demandCoverage": 0.304,
+   "depth": 0.149,
+   "fresh": 0.24,
+   "views": 8879,
+   "access": 3.0,
    "speakersPerArticle": 267.0
   },
   {
@@ -303,16 +303,16 @@
    "native": "भोजपुरी",
    "script": "Devanagari",
    "speakers": 50.6,
-   "topics": 509,
+   "topics": 508,
    "present": 88,
-   "missing": 421,
-   "stubs": 80,
-   "substantial": 8,
+   "missing": 420,
+   "stubs": 81,
+   "substantial": 7,
    "coverage": 0.173,
    "demandCoverage": 0.3,
    "depth": 0.05,
-   "fresh": 0.489,
-   "views": 40302,
+   "fresh": 0.727,
+   "views": 35010,
    "access": 1.4,
    "speakersPerArticle": 575000.0
   },
@@ -322,37 +322,18 @@
    "native": "ᱥᱟᱱᱛᱟᱲᱤ",
    "script": "Ol Chiki",
    "speakers": 7.4,
-   "topics": 509,
+   "topics": 508,
    "present": 57,
-   "missing": 452,
+   "missing": 451,
    "stubs": 50,
    "substantial": 7,
    "coverage": 0.112,
-   "demandCoverage": 0.227,
+   "demandCoverage": 0.229,
    "depth": 0.082,
-   "fresh": 0.298,
-   "views": 7491,
+   "fresh": 0.281,
+   "views": 5817,
    "access": 1.3,
    "speakersPerArticle": 129825.0
-  },
-  {
-   "code": "ks",
-   "name": "Kashmiri",
-   "native": "کٲشُر",
-   "script": "Perso-Arabic",
-   "speakers": 6.8,
-   "topics": 509,
-   "present": 96,
-   "missing": 413,
-   "stubs": 96,
-   "substantial": 0,
-   "coverage": 0.189,
-   "demandCoverage": 0.398,
-   "depth": 0.027,
-   "fresh": 0.531,
-   "views": 10561,
-   "access": 1.1,
-   "speakersPerArticle": 70833.0
   },
   {
    "code": "tcy",
@@ -360,18 +341,37 @@
    "native": "ತುಳು",
    "script": "Kannada",
    "speakers": 1.8,
-   "topics": 509,
-   "present": 42,
-   "missing": 467,
-   "stubs": 37,
-   "substantial": 5,
-   "coverage": 0.083,
-   "demandCoverage": 0.149,
-   "depth": 0.109,
-   "fresh": 0.952,
-   "views": 10509,
-   "access": 1.0,
-   "speakersPerArticle": 42857.0
+   "topics": 508,
+   "present": 43,
+   "missing": 465,
+   "stubs": 36,
+   "substantial": 7,
+   "coverage": 0.085,
+   "demandCoverage": 0.15,
+   "depth": 0.111,
+   "fresh": 0.605,
+   "views": 7195,
+   "access": 1.2,
+   "speakersPerArticle": 41860.0
+  },
+  {
+   "code": "ks",
+   "name": "Kashmiri",
+   "native": "کٲشُر",
+   "script": "Perso-Arabic",
+   "speakers": 6.8,
+   "topics": 508,
+   "present": 96,
+   "missing": 412,
+   "stubs": 96,
+   "substantial": 0,
+   "coverage": 0.189,
+   "demandCoverage": 0.401,
+   "depth": 0.027,
+   "fresh": 0.552,
+   "views": 7211,
+   "access": 1.1,
+   "speakersPerArticle": 70833.0
   },
   {
    "code": "gom",
@@ -379,18 +379,18 @@
    "native": "कोंकणी",
    "script": "Devanagari",
    "speakers": 2.3,
-   "topics": 509,
-   "present": 16,
-   "missing": 493,
+   "topics": 508,
+   "present": 17,
+   "missing": 491,
    "stubs": 12,
-   "substantial": 4,
-   "coverage": 0.031,
-   "demandCoverage": 0.091,
-   "depth": 0.144,
+   "substantial": 5,
+   "coverage": 0.033,
+   "demandCoverage": 0.093,
+   "depth": 0.145,
    "fresh": 0.0,
-   "views": 3587,
+   "views": 2804,
    "access": 1.0,
-   "speakersPerArticle": 143750.0
+   "speakersPerArticle": 135294.0
   },
   {
    "code": "mai",
@@ -398,18 +398,18 @@
    "native": "मैथिली",
    "script": "Devanagari",
    "speakers": 13.6,
-   "topics": 509,
-   "present": 41,
-   "missing": 468,
-   "stubs": 40,
+   "topics": 508,
+   "present": 42,
+   "missing": 466,
+   "stubs": 41,
    "substantial": 1,
-   "coverage": 0.081,
-   "demandCoverage": 0.147,
-   "depth": 0.028,
-   "fresh": 0.293,
-   "views": 5692,
+   "coverage": 0.083,
+   "demandCoverage": 0.149,
+   "depth": 0.027,
+   "fresh": 0.31,
+   "views": 4198,
    "access": 0.4,
-   "speakersPerArticle": 331707.0
+   "speakersPerArticle": 323810.0
   },
   {
    "code": "mni",
@@ -417,16 +417,16 @@
    "native": "ꯃꯤꯇꯩꯂꯣꯟ",
    "script": "Meitei",
    "speakers": 1.8,
-   "topics": 509,
+   "topics": 508,
    "present": 16,
-   "missing": 493,
+   "missing": 492,
    "stubs": 16,
    "substantial": 0,
    "coverage": 0.031,
    "demandCoverage": 0.075,
    "depth": 0.017,
    "fresh": 0.188,
-   "views": 5106,
+   "views": 2752,
    "access": 0.1,
    "speakersPerArticle": 112500.0
   }
@@ -465,26 +465,554 @@
  ],
  "categoryScores": [
   {
+   "lang": "bn",
+   "category": "science",
+   "coverage": 0.957,
+   "access": 39.8,
+   "present": 44,
+   "topics": 46
+  },
+  {
+   "lang": "ta",
+   "category": "agriculture",
+   "coverage": 0.846,
+   "access": 23.8,
+   "present": 44,
+   "topics": 52
+  },
+  {
+   "lang": "ta",
+   "category": "health",
+   "coverage": 0.884,
+   "access": 37.8,
+   "present": 61,
+   "topics": 69
+  },
+  {
+   "lang": "ta",
+   "category": "rights",
+   "coverage": 0.894,
+   "access": 23.7,
+   "present": 42,
+   "topics": 47
+  },
+  {
+   "lang": "gu",
+   "category": "money",
+   "coverage": 0.259,
+   "access": 16.6,
+   "present": 7,
+   "topics": 27
+  },
+  {
+   "lang": "gu",
+   "category": "diseases",
+   "coverage": 0.11,
+   "access": 6.1,
+   "present": 33,
+   "topics": 299
+  },
+  {
+   "lang": "ur",
+   "category": "agriculture",
+   "coverage": 0.615,
+   "access": 10.0,
+   "present": 32,
+   "topics": 52
+  },
+  {
+   "lang": "ur",
+   "category": "health",
+   "coverage": 0.783,
+   "access": 6.7,
+   "present": 54,
+   "topics": 69
+  },
+  {
+   "lang": "ur",
+   "category": "rights",
+   "coverage": 0.511,
+   "access": 19.1,
+   "present": 24,
+   "topics": 47
+  },
+  {
+   "lang": "bh",
+   "category": "science",
+   "coverage": 0.761,
+   "access": 3.8,
+   "present": 35,
+   "topics": 46
+  },
+  {
+   "lang": "kn",
+   "category": "science",
+   "coverage": 0.848,
+   "access": 38.5,
+   "present": 39,
+   "topics": 46
+  },
+  {
+   "lang": "or",
+   "category": "money",
+   "coverage": 0.185,
+   "access": 5.7,
+   "present": 5,
+   "topics": 27
+  },
+  {
+   "lang": "or",
+   "category": "diseases",
+   "coverage": 0.742,
+   "access": 9.1,
+   "present": 222,
+   "topics": 299
+  },
+  {
+   "lang": "ml",
+   "category": "money",
+   "coverage": 0.444,
+   "access": 15.8,
+   "present": 12,
+   "topics": 27
+  },
+  {
+   "lang": "ml",
+   "category": "diseases",
+   "coverage": 0.532,
+   "access": 13.0,
+   "present": 159,
+   "topics": 299
+  },
+  {
+   "lang": "pa",
+   "category": "science",
+   "coverage": 0.848,
+   "access": 8.6,
+   "present": 39,
+   "topics": 46
+  },
+  {
+   "lang": "as",
+   "category": "money",
+   "coverage": 0.222,
+   "access": 2.9,
+   "present": 6,
+   "topics": 27
+  },
+  {
+   "lang": "as",
+   "category": "diseases",
+   "coverage": 0.234,
+   "access": 4.3,
+   "present": 70,
+   "topics": 299
+  },
+  {
+   "lang": "sat",
+   "category": "money",
+   "coverage": 0.037,
+   "access": 0.2,
+   "present": 1,
+   "topics": 27
+  },
+  {
+   "lang": "sat",
+   "category": "diseases",
+   "coverage": 0.054,
+   "access": 0.5,
+   "present": 16,
+   "topics": 299
+  },
+  {
+   "lang": "ks",
+   "category": "science",
+   "coverage": 0.522,
+   "access": 1.2,
+   "present": 24,
+   "topics": 46
+  },
+  {
+   "lang": "ne",
+   "category": "money",
+   "coverage": 0.481,
+   "access": 3.9,
+   "present": 13,
+   "topics": 27
+  },
+  {
+   "lang": "ne",
+   "category": "diseases",
+   "coverage": 0.247,
+   "access": 2.7,
+   "present": 74,
+   "topics": 299
+  },
+  {
+   "lang": "tcy",
+   "category": "agriculture",
+   "coverage": 0.231,
+   "access": 3.2,
+   "present": 12,
+   "topics": 52
+  },
+  {
+   "lang": "tcy",
+   "category": "health",
+   "coverage": 0.116,
+   "access": 0.9,
+   "present": 8,
+   "topics": 69
+  },
+  {
+   "lang": "tcy",
+   "category": "rights",
+   "coverage": 0.064,
+   "access": 2.4,
+   "present": 3,
+   "topics": 47
+  },
+  {
+   "lang": "mni",
+   "category": "money",
+   "coverage": 0.037,
+   "access": 0.0,
+   "present": 1,
+   "topics": 27
+  },
+  {
+   "lang": "mni",
+   "category": "diseases",
+   "coverage": 0.007,
+   "access": 0.0,
+   "present": 2,
+   "topics": 299
+  },
+  {
+   "lang": "hi",
+   "category": "agriculture",
+   "coverage": 0.904,
+   "access": 18.5,
+   "present": 47,
+   "topics": 52
+  },
+  {
+   "lang": "hi",
+   "category": "health",
+   "coverage": 0.87,
+   "access": 34.5,
+   "present": 60,
+   "topics": 69
+  },
+  {
+   "lang": "hi",
+   "category": "rights",
+   "coverage": 1.0,
+   "access": 49.9,
+   "present": 47,
+   "topics": 47
+  },
+  {
+   "lang": "bn",
+   "category": "money",
+   "coverage": 0.778,
+   "access": 20.8,
+   "present": 21,
+   "topics": 27
+  },
+  {
+   "lang": "bn",
+   "category": "diseases",
+   "coverage": 0.709,
+   "access": 24.7,
+   "present": 212,
+   "topics": 299
+  },
+  {
+   "lang": "mr",
+   "category": "agriculture",
+   "coverage": 0.673,
+   "access": 11.6,
+   "present": 35,
+   "topics": 52
+  },
+  {
+   "lang": "mr",
+   "category": "health",
+   "coverage": 0.681,
+   "access": 11.2,
+   "present": 47,
+   "topics": 69
+  },
+  {
+   "lang": "mr",
+   "category": "rights",
+   "coverage": 0.745,
+   "access": 14.2,
+   "present": 35,
+   "topics": 47
+  },
+  {
+   "lang": "te",
+   "category": "agriculture",
+   "coverage": 0.692,
+   "access": 24.6,
+   "present": 36,
+   "topics": 52
+  },
+  {
+   "lang": "te",
+   "category": "health",
+   "coverage": 0.855,
+   "access": 12.5,
+   "present": 59,
+   "topics": 69
+  },
+  {
+   "lang": "te",
+   "category": "rights",
+   "coverage": 0.617,
+   "access": 35.2,
+   "present": 29,
+   "topics": 47
+  },
+  {
+   "lang": "gu",
+   "category": "science",
+   "coverage": 0.587,
+   "access": 28.8,
+   "present": 27,
+   "topics": 46
+  },
+  {
+   "lang": "bh",
+   "category": "money",
+   "coverage": 0.185,
+   "access": 1.0,
+   "present": 5,
+   "topics": 27
+  },
+  {
+   "lang": "bh",
+   "category": "diseases",
+   "coverage": 0.04,
+   "access": 0.1,
+   "present": 12,
+   "topics": 299
+  },
+  {
+   "lang": "kn",
+   "category": "money",
+   "coverage": 0.63,
+   "access": 29.7,
+   "present": 17,
+   "topics": 27
+  },
+  {
+   "lang": "kn",
+   "category": "diseases",
+   "coverage": 0.438,
+   "access": 16.7,
+   "present": 131,
+   "topics": 299
+  },
+  {
+   "lang": "or",
+   "category": "science",
+   "coverage": 0.5,
+   "access": 6.9,
+   "present": 23,
+   "topics": 46
+  },
+  {
+   "lang": "ml",
+   "category": "science",
+   "coverage": 0.957,
+   "access": 16.8,
+   "present": 44,
+   "topics": 46
+  },
+  {
+   "lang": "pa",
+   "category": "money",
+   "coverage": 0.444,
+   "access": 3.8,
+   "present": 12,
+   "topics": 27
+  },
+  {
+   "lang": "pa",
+   "category": "diseases",
+   "coverage": 0.321,
+   "access": 3.2,
+   "present": 96,
+   "topics": 299
+  },
+  {
+   "lang": "as",
+   "category": "science",
+   "coverage": 0.674,
+   "access": 6.1,
+   "present": 31,
+   "topics": 46
+  },
+  {
+   "lang": "mai",
+   "category": "agriculture",
+   "coverage": 0.25,
+   "access": 0.9,
+   "present": 13,
+   "topics": 52
+  },
+  {
+   "lang": "mai",
+   "category": "health",
+   "coverage": 0.087,
+   "access": 0.2,
+   "present": 6,
+   "topics": 69
+  },
+  {
+   "lang": "mai",
+   "category": "rights",
+   "coverage": 0.064,
+   "access": 1.6,
+   "present": 3,
+   "topics": 47
+  },
+  {
+   "lang": "sat",
+   "category": "science",
+   "coverage": 0.283,
+   "access": 1.8,
+   "present": 13,
+   "topics": 46
+  },
+  {
+   "lang": "ks",
+   "category": "money",
+   "coverage": 0.0,
+   "access": 0.0,
+   "present": 0,
+   "topics": 27
+  },
+  {
+   "lang": "ks",
+   "category": "diseases",
+   "coverage": 0.154,
+   "access": 1.0,
+   "present": 46,
+   "topics": 299
+  },
+  {
+   "lang": "ne",
+   "category": "science",
+   "coverage": 0.717,
+   "access": 8.7,
+   "present": 33,
+   "topics": 46
+  },
+  {
+   "lang": "sd",
+   "category": "agriculture",
+   "coverage": 0.423,
+   "access": 8.0,
+   "present": 22,
+   "topics": 52
+  },
+  {
+   "lang": "sd",
+   "category": "health",
+   "coverage": 0.435,
+   "access": 4.5,
+   "present": 30,
+   "topics": 69
+  },
+  {
+   "lang": "sd",
+   "category": "rights",
+   "coverage": 0.021,
+   "access": 0.1,
+   "present": 1,
+   "topics": 47
+  },
+  {
+   "lang": "gom",
+   "category": "agriculture",
+   "coverage": 0.096,
+   "access": 4.1,
+   "present": 5,
+   "topics": 52
+  },
+  {
+   "lang": "gom",
+   "category": "health",
+   "coverage": 0.029,
+   "access": 0.4,
+   "present": 2,
+   "topics": 69
+  },
+  {
+   "lang": "gom",
+   "category": "rights",
+   "coverage": 0.0,
+   "access": 0.0,
+   "present": 0,
+   "topics": 47
+  },
+  {
+   "lang": "mni",
+   "category": "science",
+   "coverage": 0.152,
+   "access": 0.2,
+   "present": 7,
+   "topics": 46
+  },
+  {
+   "lang": "sa",
+   "category": "agriculture",
+   "coverage": 0.327,
+   "access": 5.6,
+   "present": 17,
+   "topics": 52
+  },
+  {
+   "lang": "sa",
+   "category": "health",
+   "coverage": 0.174,
+   "access": 0.8,
+   "present": 12,
+   "topics": 69
+  },
+  {
+   "lang": "sa",
+   "category": "rights",
+   "coverage": 0.213,
+   "access": 19.7,
+   "present": 10,
+   "topics": 47
+  },
+  {
    "lang": "hi",
    "category": "money",
    "coverage": 0.889,
-   "access": 17.6,
+   "access": 17.3,
    "present": 24,
    "topics": 27
   },
   {
    "lang": "hi",
    "category": "diseases",
-   "coverage": 0.866,
+   "coverage": 0.87,
    "access": 20.8,
-   "present": 259,
+   "present": 260,
    "topics": 299
   },
   {
    "lang": "bn",
    "category": "agriculture",
    "coverage": 0.769,
-   "access": 28.3,
+   "access": 28.1,
    "present": 40,
    "topics": 52
   },
@@ -492,23 +1020,23 @@
    "lang": "bn",
    "category": "health",
    "coverage": 0.913,
-   "access": 28.7,
+   "access": 28.8,
    "present": 63,
    "topics": 69
   },
   {
    "lang": "bn",
    "category": "rights",
-   "coverage": 0.638,
-   "access": 36.7,
-   "present": 30,
+   "coverage": 0.66,
+   "access": 37.3,
+   "present": 31,
    "topics": 47
   },
   {
    "lang": "mr",
    "category": "money",
    "coverage": 0.593,
-   "access": 7.8,
+   "access": 7.6,
    "present": 16,
    "topics": 27
   },
@@ -524,23 +1052,23 @@
    "lang": "te",
    "category": "money",
    "coverage": 0.63,
-   "access": 10.9,
+   "access": 10.6,
    "present": 17,
    "topics": 27
   },
   {
    "lang": "te",
    "category": "diseases",
-   "coverage": 0.756,
-   "access": 11.3,
-   "present": 226,
+   "coverage": 0.759,
+   "access": 11.6,
+   "present": 227,
    "topics": 299
   },
   {
    "lang": "ta",
    "category": "science",
    "coverage": 0.935,
-   "access": 27.6,
+   "access": 27.8,
    "present": 43,
    "topics": 46
   },
@@ -548,7 +1076,7 @@
    "lang": "ur",
    "category": "science",
    "coverage": 0.891,
-   "access": 9.8,
+   "access": 9.7,
    "present": 41,
    "topics": 46
   },
@@ -556,7 +1084,7 @@
    "lang": "bh",
    "category": "agriculture",
    "coverage": 0.327,
-   "access": 4.8,
+   "access": 4.7,
    "present": 17,
    "topics": 52
   },
@@ -588,7 +1116,7 @@
    "lang": "kn",
    "category": "health",
    "coverage": 0.667,
-   "access": 33.7,
+   "access": 33.8,
    "present": 46,
    "topics": 69
   },
@@ -596,7 +1124,7 @@
    "lang": "kn",
    "category": "rights",
    "coverage": 0.489,
-   "access": 27.8,
+   "access": 27.3,
    "present": 23,
    "topics": 47
   },
@@ -604,7 +1132,7 @@
    "lang": "pa",
    "category": "agriculture",
    "coverage": 0.788,
-   "access": 15.7,
+   "access": 16.2,
    "present": 41,
    "topics": 52
   },
@@ -626,10 +1154,18 @@
   },
   {
    "lang": "mai",
+   "category": "money",
+   "coverage": 0.0,
+   "access": 0.0,
+   "present": 0,
+   "topics": 27
+  },
+  {
+   "lang": "mai",
    "category": "diseases",
-   "coverage": 0.04,
+   "coverage": 0.043,
    "access": 0.1,
-   "present": 12,
+   "present": 13,
    "topics": 299
   },
   {
@@ -644,7 +1180,7 @@
    "lang": "ks",
    "category": "health",
    "coverage": 0.333,
-   "access": 1.7,
+   "access": 1.8,
    "present": 23,
    "topics": 69
   },
@@ -660,31 +1196,39 @@
    "lang": "sd",
    "category": "money",
    "coverage": 0.333,
-   "access": 2.7,
+   "access": 2.8,
    "present": 9,
    "topics": 27
   },
   {
    "lang": "sd",
    "category": "diseases",
-   "coverage": 0.171,
-   "access": 2.0,
-   "present": 51,
+   "coverage": 0.187,
+   "access": 2.9,
+   "present": 56,
    "topics": 299
   },
   {
    "lang": "gom",
+   "category": "money",
+   "coverage": 0.0,
+   "access": 0.0,
+   "present": 0,
+   "topics": 27
+  },
+  {
+   "lang": "gom",
    "category": "diseases",
-   "coverage": 0.01,
+   "coverage": 0.013,
    "access": 0.2,
-   "present": 3,
+   "present": 4,
    "topics": 299
   },
   {
    "lang": "tcy",
    "category": "science",
    "coverage": 0.239,
-   "access": 1.1,
+   "access": 2.2,
    "present": 11,
    "topics": 46
   },
@@ -692,7 +1236,7 @@
    "lang": "sa",
    "category": "money",
    "coverage": 0.037,
-   "access": 0.2,
+   "access": 0.1,
    "present": 1,
    "topics": 27
   },
@@ -705,250 +1249,10 @@
    "topics": 299
   },
   {
-   "lang": "mai",
-   "category": "money",
-   "coverage": 0.0,
-   "access": 0.0,
-   "present": 0,
-   "topics": 27
-  },
-  {
-   "lang": "gom",
-   "category": "money",
-   "coverage": 0.0,
-   "access": 0.0,
-   "present": 0,
-   "topics": 27
-  },
-  {
-   "lang": "bn",
-   "category": "science",
-   "coverage": 0.957,
-   "access": 39.5,
-   "present": 44,
-   "topics": 46
-  },
-  {
-   "lang": "ta",
-   "category": "agriculture",
-   "coverage": 0.846,
-   "access": 24.1,
-   "present": 44,
-   "topics": 52
-  },
-  {
-   "lang": "ta",
-   "category": "health",
-   "coverage": 0.884,
-   "access": 37.5,
-   "present": 61,
-   "topics": 69
-  },
-  {
-   "lang": "ta",
-   "category": "rights",
-   "coverage": 0.894,
-   "access": 23.7,
-   "present": 42,
-   "topics": 47
-  },
-  {
-   "lang": "gu",
-   "category": "money",
-   "coverage": 0.259,
-   "access": 17.0,
-   "present": 7,
-   "topics": 27
-  },
-  {
-   "lang": "gu",
-   "category": "diseases",
-   "coverage": 0.11,
-   "access": 6.0,
-   "present": 33,
-   "topics": 299
-  },
-  {
-   "lang": "ur",
-   "category": "agriculture",
-   "coverage": 0.615,
-   "access": 9.9,
-   "present": 32,
-   "topics": 52
-  },
-  {
-   "lang": "ur",
-   "category": "health",
-   "coverage": 0.783,
-   "access": 6.7,
-   "present": 54,
-   "topics": 69
-  },
-  {
-   "lang": "ur",
-   "category": "rights",
-   "coverage": 0.511,
-   "access": 19.1,
-   "present": 24,
-   "topics": 47
-  },
-  {
-   "lang": "bh",
-   "category": "science",
-   "coverage": 0.761,
-   "access": 3.6,
-   "present": 35,
-   "topics": 46
-  },
-  {
-   "lang": "kn",
-   "category": "science",
-   "coverage": 0.848,
-   "access": 36.9,
-   "present": 39,
-   "topics": 46
-  },
-  {
-   "lang": "or",
-   "category": "money",
-   "coverage": 0.185,
-   "access": 5.8,
-   "present": 5,
-   "topics": 27
-  },
-  {
-   "lang": "or",
-   "category": "diseases",
-   "coverage": 0.742,
-   "access": 9.1,
-   "present": 222,
-   "topics": 299
-  },
-  {
-   "lang": "ml",
-   "category": "money",
-   "coverage": 0.444,
-   "access": 15.9,
-   "present": 12,
-   "topics": 27
-  },
-  {
-   "lang": "ml",
-   "category": "diseases",
-   "coverage": 0.522,
-   "access": 12.7,
-   "present": 156,
-   "topics": 299
-  },
-  {
-   "lang": "pa",
-   "category": "science",
-   "coverage": 0.848,
-   "access": 8.5,
-   "present": 39,
-   "topics": 46
-  },
-  {
-   "lang": "as",
-   "category": "money",
-   "coverage": 0.222,
-   "access": 2.7,
-   "present": 6,
-   "topics": 27
-  },
-  {
-   "lang": "as",
-   "category": "diseases",
-   "coverage": 0.231,
-   "access": 4.3,
-   "present": 69,
-   "topics": 299
-  },
-  {
-   "lang": "sat",
-   "category": "money",
-   "coverage": 0.037,
-   "access": 0.2,
-   "present": 1,
-   "topics": 27
-  },
-  {
-   "lang": "sat",
-   "category": "diseases",
-   "coverage": 0.054,
-   "access": 0.5,
-   "present": 16,
-   "topics": 299
-  },
-  {
-   "lang": "ks",
-   "category": "science",
-   "coverage": 0.522,
-   "access": 1.2,
-   "present": 24,
-   "topics": 46
-  },
-  {
-   "lang": "ne",
-   "category": "money",
-   "coverage": 0.481,
-   "access": 4.0,
-   "present": 13,
-   "topics": 27
-  },
-  {
-   "lang": "ne",
-   "category": "diseases",
-   "coverage": 0.247,
-   "access": 2.7,
-   "present": 74,
-   "topics": 299
-  },
-  {
-   "lang": "tcy",
-   "category": "agriculture",
-   "coverage": 0.231,
-   "access": 3.1,
-   "present": 12,
-   "topics": 52
-  },
-  {
-   "lang": "tcy",
-   "category": "health",
-   "coverage": 0.116,
-   "access": 0.9,
-   "present": 8,
-   "topics": 69
-  },
-  {
-   "lang": "tcy",
-   "category": "rights",
-   "coverage": 0.064,
-   "access": 2.8,
-   "present": 3,
-   "topics": 47
-  },
-  {
-   "lang": "mni",
-   "category": "money",
-   "coverage": 0.037,
-   "access": 0.0,
-   "present": 1,
-   "topics": 27
-  },
-  {
-   "lang": "mni",
-   "category": "diseases",
-   "coverage": 0.007,
-   "access": 0.0,
-   "present": 2,
-   "topics": 299
-  },
-  {
    "lang": "hi",
    "category": "science",
    "coverage": 1.0,
-   "access": 24.7,
+   "access": 24.3,
    "present": 46,
    "topics": 46
   },
@@ -972,7 +1276,7 @@
    "lang": "ta",
    "category": "money",
    "coverage": 0.704,
-   "access": 34.3,
+   "access": 33.9,
    "present": 19,
    "topics": 27
   },
@@ -980,7 +1284,7 @@
    "lang": "ta",
    "category": "diseases",
    "coverage": 0.686,
-   "access": 19.4,
+   "access": 19.2,
    "present": 205,
    "topics": 299
   },
@@ -996,7 +1300,7 @@
    "lang": "gu",
    "category": "health",
    "coverage": 0.362,
-   "access": 18.7,
+   "access": 18.8,
    "present": 25,
    "topics": 69
   },
@@ -1004,7 +1308,7 @@
    "lang": "gu",
    "category": "rights",
    "coverage": 0.191,
-   "access": 7.1,
+   "access": 6.9,
    "present": 9,
    "topics": 47
   },
@@ -1012,16 +1316,16 @@
    "lang": "ur",
    "category": "money",
    "coverage": 0.519,
-   "access": 6.7,
+   "access": 6.4,
    "present": 14,
    "topics": 27
   },
   {
    "lang": "ur",
    "category": "diseases",
-   "coverage": 0.575,
-   "access": 5.7,
-   "present": 172,
+   "coverage": 0.582,
+   "access": 5.8,
+   "present": 174,
    "topics": 299
   },
   {
@@ -1036,7 +1340,7 @@
    "lang": "or",
    "category": "health",
    "coverage": 0.87,
-   "access": 19.8,
+   "access": 19.9,
    "present": 60,
    "topics": 69
   },
@@ -1076,7 +1380,7 @@
    "lang": "as",
    "category": "agriculture",
    "coverage": 0.423,
-   "access": 11.8,
+   "access": 11.7,
    "present": 22,
    "topics": 52
   },
@@ -1084,7 +1388,7 @@
    "lang": "as",
    "category": "health",
    "coverage": 0.58,
-   "access": 8.2,
+   "access": 8.6,
    "present": 40,
    "topics": 69
   },
@@ -1132,7 +1436,7 @@
    "lang": "ne",
    "category": "agriculture",
    "coverage": 0.635,
-   "access": 12.4,
+   "access": 12.5,
    "present": 33,
    "topics": 52
   },
@@ -1156,7 +1460,7 @@
    "lang": "sd",
    "category": "science",
    "coverage": 0.652,
-   "access": 32.4,
+   "access": 38.8,
    "present": 30,
    "topics": 46
   },
@@ -1164,16 +1468,24 @@
    "lang": "gom",
    "category": "science",
    "coverage": 0.174,
-   "access": 2.8,
+   "access": 2.9,
    "present": 8,
    "topics": 46
   },
   {
    "lang": "tcy",
+   "category": "money",
+   "coverage": 0.0,
+   "access": 0.0,
+   "present": 0,
+   "topics": 27
+  },
+  {
+   "lang": "tcy",
    "category": "diseases",
-   "coverage": 0.04,
-   "access": 0.5,
-   "present": 12,
+   "coverage": 0.043,
+   "access": 0.6,
+   "present": 13,
    "topics": 299
   },
   {
@@ -1207,318 +1519,6 @@
    "access": 5.7,
    "present": 21,
    "topics": 46
-  },
-  {
-   "lang": "tcy",
-   "category": "money",
-   "coverage": 0.0,
-   "access": 0.0,
-   "present": 0,
-   "topics": 27
-  },
-  {
-   "lang": "hi",
-   "category": "agriculture",
-   "coverage": 0.904,
-   "access": 18.6,
-   "present": 47,
-   "topics": 52
-  },
-  {
-   "lang": "hi",
-   "category": "health",
-   "coverage": 0.87,
-   "access": 34.1,
-   "present": 60,
-   "topics": 69
-  },
-  {
-   "lang": "hi",
-   "category": "rights",
-   "coverage": 1.0,
-   "access": 50.0,
-   "present": 47,
-   "topics": 47
-  },
-  {
-   "lang": "bn",
-   "category": "money",
-   "coverage": 0.741,
-   "access": 19.5,
-   "present": 20,
-   "topics": 27
-  },
-  {
-   "lang": "bn",
-   "category": "diseases",
-   "coverage": 0.702,
-   "access": 24.4,
-   "present": 210,
-   "topics": 299
-  },
-  {
-   "lang": "mr",
-   "category": "agriculture",
-   "coverage": 0.673,
-   "access": 11.8,
-   "present": 35,
-   "topics": 52
-  },
-  {
-   "lang": "mr",
-   "category": "health",
-   "coverage": 0.681,
-   "access": 11.2,
-   "present": 47,
-   "topics": 69
-  },
-  {
-   "lang": "mr",
-   "category": "rights",
-   "coverage": 0.745,
-   "access": 14.4,
-   "present": 35,
-   "topics": 47
-  },
-  {
-   "lang": "te",
-   "category": "agriculture",
-   "coverage": 0.692,
-   "access": 24.8,
-   "present": 36,
-   "topics": 52
-  },
-  {
-   "lang": "te",
-   "category": "health",
-   "coverage": 0.855,
-   "access": 12.5,
-   "present": 59,
-   "topics": 69
-  },
-  {
-   "lang": "te",
-   "category": "rights",
-   "coverage": 0.617,
-   "access": 35.1,
-   "present": 29,
-   "topics": 47
-  },
-  {
-   "lang": "gu",
-   "category": "science",
-   "coverage": 0.587,
-   "access": 28.8,
-   "present": 27,
-   "topics": 46
-  },
-  {
-   "lang": "bh",
-   "category": "money",
-   "coverage": 0.185,
-   "access": 0.9,
-   "present": 5,
-   "topics": 27
-  },
-  {
-   "lang": "bh",
-   "category": "diseases",
-   "coverage": 0.04,
-   "access": 0.1,
-   "present": 12,
-   "topics": 299
-  },
-  {
-   "lang": "kn",
-   "category": "money",
-   "coverage": 0.63,
-   "access": 30.0,
-   "present": 17,
-   "topics": 27
-  },
-  {
-   "lang": "kn",
-   "category": "diseases",
-   "coverage": 0.431,
-   "access": 16.8,
-   "present": 129,
-   "topics": 299
-  },
-  {
-   "lang": "or",
-   "category": "science",
-   "coverage": 0.5,
-   "access": 6.9,
-   "present": 23,
-   "topics": 46
-  },
-  {
-   "lang": "ml",
-   "category": "science",
-   "coverage": 0.957,
-   "access": 16.8,
-   "present": 44,
-   "topics": 46
-  },
-  {
-   "lang": "pa",
-   "category": "money",
-   "coverage": 0.444,
-   "access": 3.8,
-   "present": 12,
-   "topics": 27
-  },
-  {
-   "lang": "pa",
-   "category": "diseases",
-   "coverage": 0.314,
-   "access": 3.3,
-   "present": 94,
-   "topics": 299
-  },
-  {
-   "lang": "as",
-   "category": "science",
-   "coverage": 0.674,
-   "access": 5.8,
-   "present": 31,
-   "topics": 46
-  },
-  {
-   "lang": "mai",
-   "category": "agriculture",
-   "coverage": 0.25,
-   "access": 0.9,
-   "present": 13,
-   "topics": 52
-  },
-  {
-   "lang": "mai",
-   "category": "health",
-   "coverage": 0.087,
-   "access": 0.2,
-   "present": 6,
-   "topics": 69
-  },
-  {
-   "lang": "mai",
-   "category": "rights",
-   "coverage": 0.064,
-   "access": 1.5,
-   "present": 3,
-   "topics": 47
-  },
-  {
-   "lang": "sat",
-   "category": "science",
-   "coverage": 0.283,
-   "access": 1.8,
-   "present": 13,
-   "topics": 46
-  },
-  {
-   "lang": "ks",
-   "category": "diseases",
-   "coverage": 0.154,
-   "access": 1.0,
-   "present": 46,
-   "topics": 299
-  },
-  {
-   "lang": "ne",
-   "category": "science",
-   "coverage": 0.717,
-   "access": 8.6,
-   "present": 33,
-   "topics": 46
-  },
-  {
-   "lang": "sd",
-   "category": "agriculture",
-   "coverage": 0.423,
-   "access": 8.0,
-   "present": 22,
-   "topics": 52
-  },
-  {
-   "lang": "sd",
-   "category": "health",
-   "coverage": 0.435,
-   "access": 3.7,
-   "present": 30,
-   "topics": 69
-  },
-  {
-   "lang": "sd",
-   "category": "rights",
-   "coverage": 0.021,
-   "access": 0.1,
-   "present": 1,
-   "topics": 47
-  },
-  {
-   "lang": "gom",
-   "category": "agriculture",
-   "coverage": 0.096,
-   "access": 4.2,
-   "present": 5,
-   "topics": 52
-  },
-  {
-   "lang": "gom",
-   "category": "health",
-   "coverage": 0.029,
-   "access": 0.4,
-   "present": 2,
-   "topics": 69
-  },
-  {
-   "lang": "mni",
-   "category": "science",
-   "coverage": 0.152,
-   "access": 0.2,
-   "present": 7,
-   "topics": 46
-  },
-  {
-   "lang": "sa",
-   "category": "agriculture",
-   "coverage": 0.327,
-   "access": 5.5,
-   "present": 17,
-   "topics": 52
-  },
-  {
-   "lang": "sa",
-   "category": "health",
-   "coverage": 0.174,
-   "access": 0.8,
-   "present": 12,
-   "topics": 69
-  },
-  {
-   "lang": "sa",
-   "category": "rights",
-   "coverage": 0.213,
-   "access": 19.9,
-   "present": 10,
-   "topics": 47
-  },
-  {
-   "lang": "ks",
-   "category": "money",
-   "coverage": 0.0,
-   "access": 0.0,
-   "present": 0,
-   "topics": 27
-  },
-  {
-   "lang": "gom",
-   "category": "rights",
-   "coverage": 0.0,
-   "access": 0.0,
-   "present": 0,
-   "topics": 47
   }
  ]
 }
